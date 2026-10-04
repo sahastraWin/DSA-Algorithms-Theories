@@ -13,8 +13,8 @@
 
 <b>
 <a href="#-explore-the-vault">🗺️ Explore</a> &nbsp;·&nbsp;
-<a href="#-learning-roadmap">🛣️ Roadmap</a> &nbsp;·&nbsp;
-<a href="#-complexity-cheat-sheet">⏱️ Cheat Sheet</a> &nbsp;·&nbsp;
+<a href="#%EF%B8%8F-learning-roadmap">🛣️ Roadmap</a> &nbsp;·&nbsp;
+<a href="#%EF%B8%8F-complexity-cheat-sheet">⏱️ Cheat Sheet</a> &nbsp;·&nbsp;
 <a href="#-meme-corner">😂 Memes</a> &nbsp;·&nbsp;
 <a href="#-getting-started">🚀 Start</a>
 </b>
@@ -55,8 +55,8 @@ Built for 📖 **continuous study**, 🎯 **interview prep**, and ⚡ **fast rev
 - [🧠 Algorithmic Techniques & Math](#-algorithmic-techniques--math)
 - [📏 Linear Data Structures](#-linear-data-structures)
 - [🌳 Non-Linear Data Structures](#-non-linear-data-structures)
-- [🛣️ Learning Roadmap](#-learning-roadmap)
-- [⏱️ Complexity Cheat Sheet](#-complexity-cheat-sheet)
+- [🛣️ Learning Roadmap](#%EF%B8%8F-learning-roadmap)
+- [⏱️ Complexity Cheat Sheet](#%EF%B8%8F-complexity-cheat-sheet)
 - [😂 Meme Corner](#-meme-corner)
 - [🚀 Getting Started](#-getting-started)
 - [🤝 Contributing](#-contributing)
@@ -76,8 +76,11 @@ Built for 📖 **continuous study**, 🎯 **interview prep**, and ⚡ **fast rev
 ├── 📏 Linear Data Structures/
 │   └── Array · LL · Stack and Queues · String
 │
-└── 🌳 Non-Linear Data Structures/
-    └── Tree · Heaps · Graph · Tries · Fenwick and Segment Tree
+├── 🌳 Non-Linear Data Structures/
+│   └── Tree · Heaps · Graph · Tries · Fenwick and Segment Tree
+│
+└── 🎨 assets/
+    └── banner · typing · divider · GIFs · meme SVGs
 ```
 
 <div align="center">
@@ -105,7 +108,7 @@ Built for 📖 **continuous study**, 🎯 **interview prep**, and ⚡ **fast rev
 🧭 Read the 📘 **Theory** note first, then the ⚙️ **Algorithms** note.
 
 </td>
-<td width="45%" align="center" valign="middle"><img src="./assets/binary-search.gif" width="100%" alt="Algorithmic Techniques & Math"/><br/><sub>🎬 Binary search halving the search space</sub></td>
+<td width="45%" align="center" valign="middle"><img src="./assets/binary-search.gif" width="100%" alt="Binary search animation"/><br/><sub>🎬 Binary search halving the search space</sub></td>
 </tr>
 </table>
 
@@ -134,7 +137,7 @@ Built for 📖 **continuous study**, 🎯 **interview prep**, and ⚡ **fast rev
 🧭 Read the 📘 **Theory** note first, then the ⚙️ **Algorithms** note.
 
 </td>
-<td width="45%" align="center" valign="middle"><img src="./assets/meme-offbyone.svg" width="100%" alt="Linear Data Structures"/><br/><sub>😅 Every programmer, at some point</sub></td>
+<td width="45%" align="center" valign="middle"><img src="./assets/meme-offbyone.svg" width="100%" alt="Off-by-one meme"/><br/><sub>😅 Every programmer, at some point</sub></td>
 </tr>
 </table>
 
@@ -160,7 +163,7 @@ Built for 📖 **continuous study**, 🎯 **interview prep**, and ⚡ **fast rev
 🧭 Read the 📘 **Theory** note first, then the ⚙️ **Algorithms** note.
 
 </td>
-<td width="45%" align="center" valign="middle"><img src="./assets/meme-graph.svg" width="100%" alt="Non-Linear Data Structures"/><br/><sub>😈 Cycles are a feature, not a bug</sub></td>
+<td width="45%" align="center" valign="middle"><img src="./assets/meme-graph.svg" width="100%" alt="Graph meme"/><br/><sub>😈 Cycles are a feature, not a bug</sub></td>
 </tr>
 </table>
 
@@ -262,12 +265,12 @@ flowchart TD
 <div align="center">
 <table>
 <tr>
-<td align="center"><img src="./assets/meme-bruteforce.svg" width="100%" alt="brute force meme"/></td>
-<td align="center"><img src="./assets/meme-recursion.svg" width="100%" alt="recursion meme"/></td>
+<td align="center" width="50%"><img src="./assets/meme-bruteforce.svg" width="100%" alt="brute force meme"/></td>
+<td align="center" width="50%"><img src="./assets/meme-recursion.svg" width="100%" alt="recursion meme"/></td>
 </tr>
 <tr>
-<td align="center"><img src="./assets/meme-dp.svg" width="100%" alt="dynamic programming meme"/></td>
-<td align="center"><img src="./assets/meme-offbyone.svg" width="100%" alt="off by one meme"/></td>
+<td align="center" width="50%"><img src="./assets/meme-dp.svg" width="100%" alt="dynamic programming meme"/></td>
+<td align="center" width="50%"><img src="./assets/meme-offbyone.svg" width="100%" alt="off by one meme"/></td>
 </tr>
 <tr>
 <td align="center" colspan="2"><img src="./assets/meme-graph.svg" width="50%" alt="graph meme"/></td>
