@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,12,20&height=200&section=header&text=DSA%20Algorithms%20%26%20Theories&fontSize=42&fontColor=ffffff&animation=fadeIn" alt="DSA Algorithms & Theories" width="100%"/>
+# 📚 DSA Algorithms & Theories
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=8B5CF6&center=true&vCenter=true&width=600&lines=Learn+Data+Structures;Master+Algorithms;Crack+Coding+Interviews;Revise+Fast" alt="Learn Data Structures, Master Algorithms, Crack Interviews"/>
+### 🧠 Learn Data Structures · ⚙️ Master Algorithms · 🎯 Crack Interviews
 
 <br/>
 
