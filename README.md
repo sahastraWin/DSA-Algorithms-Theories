@@ -11,13 +11,6 @@
 <img src="https://img.shields.io/badge/🗂️_Categories-3-F59E0B?style=for-the-badge" alt="categories"/>
 <img src="https://img.shields.io/badge/🔥_Status-Actively_Updated-10B981?style=for-the-badge" alt="status"/>
 
-<p>
-<img src="https://img.shields.io/github/stars/sahastraWin/DSA-Algorithms-Theories?style=flat-square&logo=github&color=8B5CF6" alt="stars"/>
-<img src="https://img.shields.io/github/forks/sahastraWin/DSA-Algorithms-Theories?style=flat-square&logo=git&color=06B6D4" alt="forks"/>
-<img src="https://img.shields.io/github/last-commit/sahastraWin/DSA-Algorithms-Theories?style=flat-square&color=F59E0B" alt="last commit"/>
-<img src="https://img.shields.io/github/repo-size/sahastraWin/DSA-Algorithms-Theories?style=flat-square&color=10B981" alt="repo size"/>
-</p>
-
 <b>
 <a href="#-explore-the-vault">🗺️ Explore</a> &nbsp;·&nbsp;
 <a href="#-learning-roadmap">🛣️ Roadmap</a> &nbsp;·&nbsp;
