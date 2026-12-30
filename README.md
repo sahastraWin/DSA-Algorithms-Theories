@@ -86,7 +86,7 @@ It has been built and tested on Windows 11.
 
 ## Notes and programs
 
-Read the PDFs right here without installing anything. **Theory** explains the ideas and patterns, and **Algorithms** holds the programs.
+You can read the notes without installing the site. Open one and, if GitHub does not show a preview, use its download button. **Theory** explains the ideas and patterns, and **Algorithms** holds the programs.
 
 ### Linear Data Structures
 
