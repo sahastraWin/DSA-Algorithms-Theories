@@ -1,0 +1,58 @@
+/*
+  Three rooms to do a dry run in. Every colour in the app comes from here.
+    light  Paper       an exercise book: warm page, violet ink
+    dark   Midnight    the original look
+    chalk  Chalkboard  green slate, chalk sticks, a wooden ledge
+
+  The trace colours always mean the same thing:
+    --read   a value is being looked at        --done  a value just changed, or a test was true
+    --write  a value is being written          --miss  a test was false, or an error
+    --call   a function is on the call stack   --p0..7 pointer and index names
+*/
+:root, .paper {
+  --radius: 0.625rem;
+  --display: "Space Grotesk Variable", sans-serif; --display-track: -0.015em;
+  --font-code: "JetBrains Mono Variable", Consolas, monospace;
+  --background: #f8f7f3; --foreground: #1d1b2e; --card: #ffffff; --popover: #ffffff; --muted: #efedf2; --secondary: #e9e6ef; --accent: #efedf2;
+  --muted-foreground: #5f5c75; --border: rgb(29 27 46 / 0.13); --input: rgb(29 27 46 / 0.2); --field: #f1eff0; --code-bg: #fdfcfa; --ledge: var(--border);
+  --primary: #6a3fd0; --primary-foreground: #ffffff; --destructive: #b8283f;
+  --read: #0b74b8; --write: #a85c00; --done: #1b7d4c; --call: #6a3fd0; --miss: #c02f4b;
+  --p0: #0b74b8; --p1: #b52d78; --p2: #946200; --p3: #6a3fd0; --p4: #1b7d4c; --p5: #b34d12; --p6: #b8283f; --p7: #0c7885; --chip-ink: #ffffff;
+  --code-kw: #8427bd; --code-type: #0b6c7d; --code-str: #1a6428; --code-num: #a33507; --code-com: #6c6985; --code-fn: #1b58c4; --code-pp: #a91f61; --code-op: #4a4763;
+}
+.dark {
+  --background: #0a0a0f; --foreground: #e8e6ff; --card: #12121a; --popover: #1a1a25; --muted: #1b1b27; --secondary: #232332; --accent: #20202e;
+  --muted-foreground: #9a98b8; --border: rgb(232 230 255 / 0.11); --input: rgb(232 230 255 / 0.17); --field: #07070b; --code-bg: #0d0d14; --ledge: var(--border);
+  --primary: #a17bfa; --primary-foreground: #0d0819; --destructive: #fb7185;
+  --read: #45bdf5; --write: #f7b93e; --done: #3fd19a; --call: #a78bfa; --miss: #fb7185;
+  --p0: #45bdf5; --p1: #f27fbb; --p2: #f7c948; --p3: #b09bfa; --p4: #3fd19a; --p5: #fb9a4b; --p6: #f98080; --p7: #35d0e6; --chip-ink: #0a0a0f;
+  --code-kw: #c792ea; --code-type: #67d4e8; --code-str: #9ece8a; --code-num: #f7a072; --code-com: #7f7d9d; --code-fn: #82aaff; --code-pp: #f08bb4; --code-op: #a9a6c9;
+}
+.chalk {
+  --display: "Kalam", "Comic Sans MS", cursive; --display-track: 0;
+  --background: #1f302a; --foreground: #f3efe0; --card: #253831; --popover: #2f443c; --muted: #2c4038; --secondary: #344a41; --accent: #33493f;
+  --muted-foreground: #afc0b5; --border: rgb(243 239 224 / 0.17); --input: rgb(243 239 224 / 0.26); --field: #1a2923; --code-bg: #1b2b25; --ledge: #8f6b43;
+  --primary: #f4d873; --primary-foreground: #27301f; --destructive: #f6a5a0;
+  --read: #a3d2ee; --write: #f7ba82; --done: #afe0a0; --call: #d6bdf0; --miss: #f6a5a0;
+  --p0: #a3d2ee; --p1: #f3b3cf; --p2: #f4d873; --p3: #d6bdf0; --p4: #afe0a0; --p5: #f7ba82; --p6: #f6a5a0; --p7: #9fded6; --chip-ink: #1f302a;
+  --code-kw: #f3b3cf; --code-type: #9fded6; --code-str: #bfe3a8; --code-num: #f7ba82; --code-com: #94a99d; --code-fn: #a3d2ee; --code-pp: #f4d873; --code-op: #cfd6c8;
+}
+:root, .paper, .dark, .chalk {
+  --card-foreground: var(--foreground); --popover-foreground: var(--foreground); --secondary-foreground: var(--foreground); --accent-foreground: var(--foreground);
+  --ring: var(--primary); --acc: var(--primary); --on-acc: var(--primary-foreground);
+}
+
+/* A topic's own hue marks its icon and progress only, tuned so it is readable in each room. */
+.topic { --topic: color-mix(in oklab, var(--hue) 56%, #1d1b2e); }
+.dark .topic { --topic: var(--hue); }
+.chalk .topic { --topic: color-mix(in oklab, var(--hue) 48%, #f3efe0); }
+
+/* Chalkboard: half-wiped dust on the slate, and cells that look drawn by hand. */
+.chalk body {
+  background-image: radial-gradient(60rem 22rem at 12% -4%, rgb(243 239 224 / 0.055), transparent 70%), radial-gradient(48rem 26rem at 96% 38%, rgb(243 239 224 / 0.04), transparent 70%), radial-gradient(40rem 18rem at 34% 104%, rgb(243 239 224 / 0.05), transparent 70%);
+  background-attachment: fixed;
+}
+.chalk .cell { border-radius: 11px 7px 12px 6px / 7px 12px 6px 11px; border-width: 1.5px; }
+.chalk .ledge.border-b { border-bottom-width: 3px; }
+.chalk .ledge.border-t { border-top-width: 3px; }
+.ledge { border-color: var(--ledge); }

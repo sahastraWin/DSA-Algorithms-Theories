@@ -1,0 +1,173 @@
+{
+ "meta": {
+  "String": {
+   "name": "String",
+   "icon": "Aa",
+   "color": "#f97316",
+   "tip": "Master sliding window & KMP early — they appear in 60%+ of string problems."
+  },
+  "DP": {
+   "name": "DP",
+   "icon": "∑",
+   "color": "#8b5cf6",
+   "tip": "Always identify: state, transition, base case. Memoize top-down first, optimize later."
+  },
+  "Tree": {
+   "name": "Trees",
+   "icon": "🌲",
+   "color": "#22c55e",
+   "tip": "Most tree problems reduce to DFS with post-order logic. Trust the recursion."
+  },
+  "Graph": {
+   "name": "Graph",
+   "icon": "⬡",
+   "color": "#06b6d4",
+   "tip": "BFS = shortest path (unweighted). Dijkstra = non-negative weights. Bellman-Ford = negatives."
+  },
+  "Array": {
+   "name": "Array",
+   "icon": "[]",
+   "color": "#f59e0b",
+   "tip": "Prefix sum + two pointers solve 70% of array problems. Always check if sorting helps."
+  },
+  "Maths": {
+   "name": "Maths",
+   "icon": "π",
+   "color": "#ec4899",
+   "tip": "Learn modular arithmetic cold. Almost every CP problem involves mod 10⁹+7."
+  },
+  "Greedy": {
+   "name": "Greedy",
+   "icon": "↗",
+   "color": "#10b981",
+   "tip": "To prove greedy: show exchange argument — swapping the greedy choice can't improve the answer."
+  },
+  "Stack and Queue": {
+   "name": "Stack & Queues",
+   "icon": "⧉",
+   "color": "#3b82f6",
+   "tip": "Monotonic stack is the hidden gem — it solves Next Greater Element in O(n)."
+  },
+  "Bit Manipulation": {
+   "name": "Bit Manipulation",
+   "icon": "⊕",
+   "color": "#a855f7",
+   "tip": "XOR tricks: a^a=0, a^0=a. Two missing numbers? XOR them all and split by a set bit."
+  },
+  "Binary Search": {
+   "name": "Binary Search",
+   "icon": "÷",
+   "color": "#ef4444",
+   "tip": "Binary Search on Answer is a paradigm: if you can check feasibility in O(n), search in O(n log n)."
+  },
+  "Recursion and Backtracking": {
+   "name": "Recursion & Backtracking",
+   "icon": "↩",
+   "color": "#14b8a6",
+   "tip": "Prune early and often. The difference between TLE and AC is usually one smart pruning condition."
+  },
+  "FSTrees": {
+   "name": "Fenwick & Segment Trees",
+   "icon": "⊢",
+   "color": "#f97316",
+   "tip": "BIT for prefix sums. Segment tree when you need range updates — add lazy propagation then."
+  },
+  "Tries": {
+   "name": "Tries",
+   "icon": "T",
+   "color": "#06b6d4",
+   "tip": "Binary (XOR) Trie is a CP superweapon. Maximize/minimize XOR in a set in O(n·32)."
+  },
+  "LL": {
+   "name": "Linked List",
+   "icon": "⟵",
+   "color": "#84cc16",
+   "tip": "Floyd's cycle detection (slow/fast pointer) is the one technique to know cold."
+  },
+  "Heap": {
+   "name": "Heaps",
+   "icon": "△",
+   "color": "#f59e0b",
+   "tip": "Two-heap trick for median maintenance. Always ask: do I need the K smallest/largest?"
+  }
+ },
+ "tips": {
+  "Basic String Operations": "Always think frequency map (26-array) before reaching for a HashMap.",
+  "Pattern Matching": "KMP's failure function is the core idea — it tells you the longest proper prefix that is also a suffix.",
+  "Substring Problems": "Sliding window with two pointers covers most 'longest/shortest substring with condition' problems.",
+  "String Hashing": "Double hash with two large primes reduces collision probability to near zero.",
+  "Suffix Structures": "SA + LCP answers almost every hard string query. Build the SA first, then the LCP with Kasai's.",
+  "Trie-Based Algorithms": "Use array[26] for speed in contests; use HashMap for generality.",
+  "String DP": "Define dp[i][j] as the answer for substrings s[0..i] and t[0..j] — this covers LCS, Edit Distance, etc.",
+  "Advanced / CP Strings": "SAM is the most powerful string structure — O(n) and answers distinct substring count instantly.",
+  "Linear DP": "Identify what changes between states. For 1D DP, usually it's the index and a small extra parameter.",
+  "Strings & Sequences": "LCS table has a beautiful 2D structure — both strings on the axes, diagonal fills the table.",
+  "Knapsack Variants": "0/1 = iterate w backwards. Unbounded = iterate w forwards. This one trick differentiates them.",
+  "Grid & Matrix": "For grid DP, state is (row, col). Initialize borders, fill inner cells using neighbors.",
+  "Interval DP": "Merge-based problems: dp[i][j] = best result for the subarray from i to j.",
+  "Tree DP": "Post-order DFS: solve children first, then use their values to compute the current node.",
+  "Advanced DP": "Bitmask DP: use (mask, node) as state. Only feasible when n ≤ 20.",
+  "Traversals": "Pre-order = process root first. Post-order = process children first. In-order = gives BST sorted output.",
+  "Binary Search Trees": "For BSTs, in-order traversal always yields a sorted sequence — use this for validation.",
+  "Range Queries": "Segment tree + lazy propagation handles range-update range-query in O(log n) per operation.",
+  "Path & Connectivity": "Binary lifting precomputes 2^k ancestors, enabling O(log n) LCA queries.",
+  "Specialized Trees": "Huffman tree always builds from the two least-frequent nodes — use a min-heap.",
+  "Tree Properties": "Tree diameter = run DFS twice: first to find farthest node, second to find diameter from that node.",
+  "Traversal & Search": "For grid BFS, use a visited matrix. Push all starting cells before BFS for multi-source BFS.",
+  "Shortest Path": "Dijkstra fails on negative edges. Use Bellman-Ford or check for negative cycles with SPFA.",
+  "Minimum Spanning Tree": "Kruskal's is often easier to code. Prim's with a heap is faster on dense graphs.",
+  "Connectivity & Cycles": "Topological sort exists iff the graph is a DAG. Detect cycles with DFS coloring (white/gray/black).",
+  "Maximum Flow & Matching": "Dinic's is the go-to max flow: O(V²E) general, O(E√V) for unit-capacity graphs.",
+  "Specialized Problems": "TSP with bitmask DP is feasible only for n ≤ 20. For larger n, use heuristics.",
+  "Searching": "Binary search requires sorted data. Always verify your lo/hi updates prevent infinite loops.",
+  "Sorting": "Know when to use non-comparison sorts: counting sort for small ranges, radix for integers.",
+  "Subarray & Range": "Kadane's: dp[i] = max(a[i], a[i] + dp[i-1]). Never carry a negative prefix forward.",
+  "String Algorithms": "Suffix array construction by doubling: sort by (rank[i], rank[i+k]) in O(n log n).",
+  "Geometry / Intervals": "Line sweep: sort events by x. Process 'open' events before 'close' at the same x.",
+  "Two Pointers": "Two pointers work when shrinking/expanding the window monotonically changes the result.",
+  "Miscellaneous": "Boyer-Moore voting: one pass to find candidate, second pass to verify. O(n) time, O(1) space.",
+  "Number Theory": "Almost every CP problem uses: GCD (Euclid), fast prime check (Miller-Rabin), or mod inverse.",
+  "Combinatorics": "Precompute factorials and inverse factorials mod p for fast nCr in O(1) per query.",
+  "Geometry": "Cross product sign tells you orientation. Zero = collinear, positive = CCW, negative = CW.",
+  "Advanced CP": "Matrix exponentiation solves linear recurrences in O(k³ log n) — huge for Fibonacci-like problems.",
+  "Classical Greedy": "Sort by finish time for activity selection. Sort by value/weight ratio for fractional knapsack.",
+  "Graph - MST": "Kruskal's: sort edges + DSU. Prim's: use a min-heap expanding from any start node.",
+  "Graph - Paths": "Dijkstra's relaxation: if dist[u] + w < dist[v], update. Use lazy deletion in the heap.",
+  "CP Specific": "Job sequencing: sort by deadline. Use DSU to efficiently assign jobs to the latest available slot.",
+  "Optimization": "For stock buy/sell: if tomorrow > today, take the profit. Always greedy over local ascents.",
+  "Basics - Stack": "The shunting-yard algorithm handles operator precedence using two stacks: one for ops, one for values.",
+  "Advanced Stack": "Monotonic stack: push when condition holds, pop when it doesn't. The popped element found its answer.",
+  "Basics - Queue": "Use deque for sliding window maximum — maintain a decreasing deque of indices.",
+  "Advanced Queue": "0-1 BFS: use deque. Cost 0 edges push to front, cost 1 edges push to back. O(V+E).",
+  "Basic Operations": "Bit tricks to memorize: n&(n-1) clears lowest set bit. n&(-n) isolates lowest set bit.",
+  "Bitmasking": "Enumerate all submasks of mask m: for(s=m; s>0; s=(s-1)&m). Runs in O(2^popcount(m)) total.",
+  "XOR Properties": "XOR is its own inverse. a^b^b = a. Use this for range queries and finding unique elements.",
+  "Classical Search": "For binary search on floats, use ~100 iterations instead of an epsilon condition for safety.",
+  "Recursion Basics": "Master Theorem: T(n) = aT(n/b) + f(n). Compare f(n) to n^(log_b a) to determine the case.",
+  "Classic Backtracking": "The key to N-Queens: maintain three boolean arrays for row, col, and two diagonals.",
+  "Fenwick Tree (BIT)": "BIT index trick: i += i&(-i) to go to parent. i -= i&(-i) to get prefix sum. Memorize both.",
+  "Segment Tree": "Always implement lazy propagation with a 'pending' array. Push down before accessing children.",
+  "Advanced Hybrid": "CDQ divide & conquer: solve left half, compute left→right contributions, then solve right half.",
+  "Basics": "For tries, end-of-word markers are crucial. Always distinguish 'prefix exists' from 'word exists'.",
+  "Memory Optimization": "Compressed trie reduces nodes from O(N·L) to O(N). Use it when strings are long and sparse.",
+  "XOR Tries": "Binary trie for max XOR: greedily pick the opposite bit at each level. O(32) per query.",
+  "Classic Problems": "Floyd's cycle: slow moves +1, fast moves +2. They meet inside the cycle. Then reset one to head.",
+  "Complex Structures": "Dancing Links (DLX) uses circular doubly-linked lists for extremely fast backtracking on exact cover.",
+  "Applications": "LRU Cache: HashMap for O(1) lookup + doubly linked list for O(1) insertion/deletion.",
+  "Classic Algorithms": "K-way merge with a min-heap: push (value, list_index) and always pop the minimum."
+ },
+ "types": {
+  "Brute Force": "#94a3b8",
+  "Two Pointers": "#38bdf8",
+  "Hashing": "#fb923c",
+  "Dynamic Programming": "#a78bfa",
+  "Greedy": "#4ade80",
+  "Data Structure": "#60a5fa",
+  "CP Technique": "#f472b6",
+  "Optimization": "#34d399",
+  "Divide & Conquer": "#fbbf24",
+  "Advanced CP": "#f87171",
+  "Tree Algorithm": "#86efac",
+  "Graph Algorithm": "#67e8f9"
+ }
+}

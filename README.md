@@ -1,221 +1,240 @@
 <div align="center">
 
-# 📚 DSA Algorithms & Theories
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/images/banner-dark.svg">
+  <img src="docs/images/banner-light.svg" alt="DSA Pattern Visualizer. Watch a pattern run, then write it yourself." width="100%">
+</picture>
 
-### 🧠 Learn Data Structures · ⚙️ Master Algorithms · 🎯 Crack Interviews
+<br><br>
 
-<br/>
+![C++ programs](https://img.shields.io/badge/C%2B%2B_programs-677-6a3fd0?style=flat-square)
+![PDF notes](https://img.shields.io/badge/PDF_notes-35-1a6fb0?style=flat-square)
+![Topics](https://img.shields.io/badge/topics-16-17805a?style=flat-square)
+![Next.js](https://img.shields.io/badge/Next.js-16-1d1b26?style=flat-square&logo=nextdotjs&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-5-3178c6?style=flat-square&logo=typescript&logoColor=white)
 
-![Notes](https://img.shields.io/badge/📚_PDF_Notes-35-8B5CF6?style=for-the-badge)
-![Topics](https://img.shields.io/badge/🧩_Topics-16-06B6D4?style=for-the-badge)
-![Categories](https://img.shields.io/badge/🗂️_Categories-3-F59E0B?style=for-the-badge)
-![Status](https://img.shields.io/badge/🔥_Status-Actively_Updated-10B981?style=for-the-badge)
+[**Run it**](#run-it) · [**Features**](#features) · [**Notes and programs**](#notes-and-programs) · [**Roadmap**](#roadmap) · [**Cheat sheet**](#cheat-sheet) · [**How it works**](#how-it-works)
 
 </div>
 
----
+<br>
 
-## ✨ About
+A study desk for data structures and algorithms. Pick a program, watch every line run on real values, read the theory beside it, then write it from memory and check your answer.
 
-**DSA Algorithms & Theories** is a personal, structured knowledge base with theory breakdowns, algorithm patterns and reference notes for core **Data Structures & Algorithms**.
+<div align="center">
+  <img src="docs/images/dry-run.gif" alt="Merge sort running line by line, with the array, variables and call stack updating at each step" width="100%">
+</div>
 
-Every topic has two notes:
+## Features
 
-- 📘 **Theory:** concepts, intuition, properties, and when to use it
-- ⚙️ **Algorithms:** patterns, standard techniques, and implementation notes
+| | |
+|:--|:--|
+| **Real dry runs** | The site compiles the C++ file and records what each line did. Nothing on screen is scripted by hand. |
+| **Views for each structure** | Arrays, matrices, linked lists, trees, graphs, tries, heaps and recursion each get their own drawing. |
+| **Step any way you like** | Play, step back, step over a call, or click a line number to jump to the next time it runs. |
+| **Practice mode** | Write the functions, fill the gaps or start from scratch. **Check** compares your output, and **Dry run mine** animates your own code. |
+| **Notes that match the code** | The notes read their programs from the `.cpp` files, so the site always shows the current version. |
 
-Built for continuous study, interview prep and fast revision.
+<table>
+  <tr>
+    <td width="50%"><img src="docs/images/tree-chalkboard.webp" alt="A tree traversal in the Chalkboard theme"><br><b>Visualize</b>, in the Chalkboard theme</td>
+    <td width="50%"><img src="docs/images/practice-paper.webp" alt="Practice mode for merge sort in the Paper theme"><br><b>Practice</b>, in the Paper theme</td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="docs/images/notes-paper.webp" alt="The graph theory note with its roadmap diagram"><br><b>Read</b> the notes with diagrams and an outline</td>
+    <td width="50%"><img src="docs/images/home-midnight.webp" alt="The home page in the Midnight theme"><br><b>Pick</b> a topic, in the Midnight theme</td>
+  </tr>
+</table>
 
-## 🧭 Contents
+## Run it
 
-[Explore](#-explore-the-vault) · [Techniques & Math](#-algorithmic-techniques--math) · [Linear](#-linear-data-structures) · [Non-Linear](#-non-linear-data-structures) · [Roadmap](#%EF%B8%8F-learning-roadmap) · [Cheat Sheet](#%EF%B8%8F-complexity-cheat-sheet) · [Memes](#-meme-corner) · [Start](#-getting-started)
+You need:
 
----
+- [Node.js](https://nodejs.org) 24 or newer
+- **g++ 8 or newer**. The newest one found is used, including the one bundled with CLion.
+- [Git LFS](https://git-lfs.com), because the PDFs are stored with it
 
-## 🗺️ Explore the Vault
-
-```text
-DSA-Algorithms-Theories/
-├── Algorithmic Techniques & Math/    (7 topics)
-│   ├── BS · Bit-Manipulation · DP · Greedy
-│   └── Maths · Recursion and Backtracking · Sorting
-├── Linear Data Structures/           (4 topics)
-│   └── Array · LL · Stack and Queues · String
-└── Non-Linear Data Structures/       (5 topics)
-    └── Tree · Heaps · Graph · Tries · Fenwick and Segment Tree
+```bash
+git lfs install
+git clone https://github.com/sahastraWin/DSA-Algorithms-Theories.git
+cd DSA-Algorithms-Theories
+npm install
+npm run dev
 ```
 
-| | Category | Topics | Overview |
-|:-:|:--|:-:|:-:|
-| 🧠 | **[Algorithmic Techniques & Math](./Algorithmic%20Techniques%20%26%20Math)** | 7 | [📄 PDF](./Algorithmic%20Techniques%20%26%20Math/Algorithms%20Technique%20%26%20Maths.pdf) |
-| 📏 | **[Linear Data Structures](./Linear%20Data%20Structures)** | 4 | [📄 PDF](./Linear%20Data%20Structures/Linear%20Data%20Structure.pdf) |
-| 🌳 | **[Non-Linear Data Structures](./Non-Linear%20Data%20Structures)** | 5 | [📄 PDF](./Non-Linear%20Data%20Structures/Non-Linear%20Data%20Structure.pdf) |
+Open **http://localhost:3000**. For faster pages, run `npm run build` once and then `npm start`.
 
----
+> [!IMPORTANT]
+> The site compiles and runs the code you type, so it only answers on your own computer. Do not host it publicly.
 
-## 🧠 Algorithmic Techniques & Math
+It has been built and tested on Windows 11.
 
-> *Problem-solving paradigms and mathematical foundations. Read the Theory note first, then the Algorithms note.*
+<details>
+<summary><b>Keyboard shortcuts</b></summary>
 
-| Topic | 📘 Theory | ⚙️ Algorithms |
-|:--|:-:|:-:|
-| 🔍 **Binary Search** | [📖 Open](./Algorithmic%20Techniques%20%26%20Math/BS/BS.pdf) | [🛠️ Open](./Algorithmic%20Techniques%20%26%20Math/BS/BS-Algorithms.pdf) |
-| ⚡ **Bit Manipulation** | [📖 Open](./Algorithmic%20Techniques%20%26%20Math/Bit-Manipulation/Bit-Manipulation.pdf) | [🛠️ Open](./Algorithmic%20Techniques%20%26%20Math/Bit-Manipulation/Algorithms.pdf) |
-| 🧩 **Dynamic Programming** | [📖 Open](./Algorithmic%20Techniques%20%26%20Math/DP/DP.pdf) | [🛠️ Open](./Algorithmic%20Techniques%20%26%20Math/DP/DP-Algorithms.pdf) |
-| 🎯 **Greedy** | [📖 Open](./Algorithmic%20Techniques%20%26%20Math/Greedy/Greedy.pdf) | [🛠️ Open](./Algorithmic%20Techniques%20%26%20Math/Greedy/Greedy-Algorithms.pdf) |
-| ➗ **Maths** | [📖 Open](./Algorithmic%20Techniques%20%26%20Math/Maths/Maths.pdf) | [🛠️ Open](./Algorithmic%20Techniques%20%26%20Math/Maths/Maths-Algorithms.pdf) |
-| 🔁 **Recursion & Backtracking** | [📖 Open](./Algorithmic%20Techniques%20%26%20Math/Recursion%20and%20Backtracking/Recursion%20%26%20Backtracking.pdf) | [🛠️ Open](./Algorithmic%20Techniques%20%26%20Math/Recursion%20and%20Backtracking/Recursion-Algorithms.pdf) |
-| 📶 **Sorting** | — | [🛠️ Open](./Algorithmic%20Techniques%20%26%20Math/Sorting/Sorting%20Algorithms.pdf) |
+<br>
 
----
+| Key | Action |
+|:--|:--|
+| <kbd>Ctrl</kbd> <kbd>K</kbd> | Search every program |
+| <kbd>→</kbd> <kbd>←</kbd> | Next or previous step |
+| <kbd>Shift</kbd> <kbd>→</kbd> | Step over a function call |
+| <kbd>Space</kbd> | Play or pause |
+| <kbd>Home</kbd> <kbd>End</kbd> | First or last step |
 
-## 📏 Linear Data Structures
+</details>
 
-> *Sequential structures, one element after another. Read the Theory note first, then the Algorithms note.*
+## Notes and programs
 
-| Topic | 📘 Theory | ⚙️ Algorithms |
-|:--|:-:|:-:|
-| 🧱 **Array** | [📖 Open](./Linear%20Data%20Structures/Array/Array.pdf) | [🛠️ Open](./Linear%20Data%20Structures/Array/Array-Algorithms.pdf) |
-| 🔗 **Linked List** | [📖 Open](./Linear%20Data%20Structures/LL/LL.pdf) | [🛠️ Open](./Linear%20Data%20Structures/LL/LL-Algorithms.pdf) |
-| 🥞 **Stack & Queue** | [📖 Open](./Linear%20Data%20Structures/Stack%20and%20Queues/Stack.pdf) | [🛠️ Open](./Linear%20Data%20Structures/Stack%20and%20Queues/SQ-Algorithms.pdf) |
-| 🔤 **String** | [📖 Open](./Linear%20Data%20Structures/String/String.pdf) | [🛠️ Open](./Linear%20Data%20Structures/String/String-Algorithms.pdf) |
+Read the PDFs right here without installing anything. **Theory** explains the ideas and patterns, and **Algorithms** holds the programs.
 
----
+### Linear Data Structures
 
-## 🌳 Non-Linear Data Structures
+[All of these notes in one PDF](DSA%20Theory%20and%20Algorithms/Linear%20Data%20Structures/Linear%20Data%20Structure.pdf)
 
-> *Hierarchical and networked structures. Read the Theory note first, then the Algorithms note.*
+| Topic | Programs | Theory | Algorithms |
+|:--|--:|:--|:--|
+| **Array** | [18](DSA%20Patterns/Array) | [Read](DSA%20Theory%20and%20Algorithms/Linear%20Data%20Structures/Array/Array.pdf) | [Read](DSA%20Theory%20and%20Algorithms/Linear%20Data%20Structures/Array/Array-Algorithms.pdf) |
+| **String** | [56](DSA%20Patterns/String) | [Read](DSA%20Theory%20and%20Algorithms/Linear%20Data%20Structures/String/String.pdf) | [Read](DSA%20Theory%20and%20Algorithms/Linear%20Data%20Structures/String/String-Algorithms.pdf) |
+| **Linked List** | [15](DSA%20Patterns/LL) | [Read](DSA%20Theory%20and%20Algorithms/Linear%20Data%20Structures/LL/LL.pdf) | [Read](DSA%20Theory%20and%20Algorithms/Linear%20Data%20Structures/LL/LL-Algorithms.pdf) |
+| **Stack & Queue** | [40](DSA%20Patterns/Stack%20and%20Queue) | [Stacks](DSA%20Theory%20and%20Algorithms/Linear%20Data%20Structures/Stack%20and%20Queues/Stack.pdf) · [Queues](DSA%20Theory%20and%20Algorithms/Linear%20Data%20Structures/Stack%20and%20Queues/Queue.pdf) | [Read](DSA%20Theory%20and%20Algorithms/Linear%20Data%20Structures/Stack%20and%20Queues/SQ-Algorithms.pdf) |
 
-| Topic | 📘 Theory | ⚙️ Algorithms |
-|:--|:-:|:-:|
-| 🌲 **Tree** | [📖 Open](./Non-Linear%20Data%20Structures/Tree/Tree.pdf) | [🛠️ Open](./Non-Linear%20Data%20Structures/Tree/Tree-Algorithms.pdf) |
-| ⛰️ **Heaps** | [📖 Open](./Non-Linear%20Data%20Structures/Heaps/Heaps.pdf) | [🛠️ Open](./Non-Linear%20Data%20Structures/Heaps/Heaps-Algorithms.pdf) |
-| 🕸️ **Graph** | [📖 Open](./Non-Linear%20Data%20Structures/Graph/Graph.pdf) | [🛠️ Open](./Non-Linear%20Data%20Structures/Graph/Graph-Algorithms.pdf) |
-| 🔡 **Tries** | [📖 Open](./Non-Linear%20Data%20Structures/Tries/Tries.pdf) | [🛠️ Open](./Non-Linear%20Data%20Structures/Tries/Tries-Algorithms.pdf) |
-| 🪜 **Fenwick & Segment Tree** | [📖 Open](./Non-Linear%20Data%20Structures/Fenwick%20and%20Segment%20Tree/F%26STree.pdf) | [🛠️ Open](./Non-Linear%20Data%20Structures/Fenwick%20and%20Segment%20Tree/F%26STree-Algorithms.pdf) |
+### Algorithmic Techniques & Math
 
----
+[All of these notes in one PDF](DSA%20Theory%20and%20Algorithms/Algorithmic%20Techniques%20%26%20Math/Algorithms%20Technique%20%26%20Maths.pdf)
 
-## 🛣️ Learning Roadmap
+| Topic | Programs | Theory | Algorithms |
+|:--|--:|:--|:--|
+| **Binary Search** | [24](DSA%20Patterns/Binary%20Search) | [Read](DSA%20Theory%20and%20Algorithms/Algorithmic%20Techniques%20%26%20Math/BS/BS.pdf) | [Read](DSA%20Theory%20and%20Algorithms/Algorithmic%20Techniques%20%26%20Math/BS/BS-Algorithms.pdf) |
+| **Sorting** | [17](DSA%20Patterns/Sorting) | In the Algorithms note | [Read](DSA%20Theory%20and%20Algorithms/Algorithmic%20Techniques%20%26%20Math/Sorting/Sorting%20Algorithms.pdf) |
+| **Recursion & Backtracking** | [31](DSA%20Patterns/Recursion%20and%20Backtracking) | [Read](DSA%20Theory%20and%20Algorithms/Algorithmic%20Techniques%20%26%20Math/Recursion%20and%20Backtracking/Recursion%20%26%20Backtracking.pdf) | [Read](DSA%20Theory%20and%20Algorithms/Algorithmic%20Techniques%20%26%20Math/Recursion%20and%20Backtracking/Recursion-Algorithms.pdf) |
+| **Bit Manipulation** | [28](DSA%20Patterns/Bit%20Manipulation) | [Read](DSA%20Theory%20and%20Algorithms/Algorithmic%20Techniques%20%26%20Math/Bit-Manipulation/Bit-Manipulation.pdf) | [Read](DSA%20Theory%20and%20Algorithms/Algorithmic%20Techniques%20%26%20Math/Bit-Manipulation/Algorithms.pdf) |
+| **Maths** | [42](DSA%20Patterns/Maths) | [Read](DSA%20Theory%20and%20Algorithms/Algorithmic%20Techniques%20%26%20Math/Maths/Maths.pdf) | [Read](DSA%20Theory%20and%20Algorithms/Algorithmic%20Techniques%20%26%20Math/Maths/Maths-Algorithms.pdf) |
+| **Greedy** | [33](DSA%20Patterns/Greedy) | [Read](DSA%20Theory%20and%20Algorithms/Algorithmic%20Techniques%20%26%20Math/Greedy/Greedy.pdf) | [Read](DSA%20Theory%20and%20Algorithms/Algorithmic%20Techniques%20%26%20Math/Greedy/Greedy-Algorithms.pdf) |
+| **Dynamic Programming** | [176](DSA%20Patterns/DP) | [Read](DSA%20Theory%20and%20Algorithms/Algorithmic%20Techniques%20%26%20Math/DP/DP.pdf) | [Read](DSA%20Theory%20and%20Algorithms/Algorithmic%20Techniques%20%26%20Math/DP/DP-Algorithms.pdf) |
 
-| Phase | Focus | Topics | Vibe |
-|:-:|:--|:--|:--|
-| 🥉 **1** | Foundations | Array · String · Maths · Bit Manipulation | *"Hello, loops."* |
-| 🥈 **2** | Core structures | Linked List · Stack · Queue · Sorting · Binary Search | *"Pointers everywhere."* |
-| 🥇 **3** | Thinking recursively | Recursion & Backtracking · Trees · Heaps · Tries | *"Turtles all the way down."* |
-| 💎 **4** | Optimization | Greedy · Dynamic Programming | *"Why compute twice?"* |
-| 👑 **5** | Advanced | Graphs · Fenwick & Segment Tree | *"Final boss unlocked."* |
+### Non-Linear Data Structures
+
+[All of these notes in one PDF](DSA%20Theory%20and%20Algorithms/Non-Linear%20Data%20Structures/Non-Linear%20Data%20Structure.pdf)
+
+| Topic | Programs | Theory | Algorithms |
+|:--|--:|:--|:--|
+| **Tree** | [37](DSA%20Patterns/Tree) | [Read](DSA%20Theory%20and%20Algorithms/Non-Linear%20Data%20Structures/Tree/Tree.pdf) | [Read](DSA%20Theory%20and%20Algorithms/Non-Linear%20Data%20Structures/Tree/Tree-Algorithms.pdf) |
+| **Heap** | [21](DSA%20Patterns/Heap) | [Read](DSA%20Theory%20and%20Algorithms/Non-Linear%20Data%20Structures/Heaps/Heaps.pdf) | [Read](DSA%20Theory%20and%20Algorithms/Non-Linear%20Data%20Structures/Heaps/Heaps-Algorithms.pdf) |
+| **Trie** | [25](DSA%20Patterns/Tries) | [Read](DSA%20Theory%20and%20Algorithms/Non-Linear%20Data%20Structures/Tries/Tries.pdf) | [Read](DSA%20Theory%20and%20Algorithms/Non-Linear%20Data%20Structures/Tries/Tries-Algorithms.pdf) |
+| **Graph** | [34](DSA%20Patterns/Graph) | [Read](DSA%20Theory%20and%20Algorithms/Non-Linear%20Data%20Structures/Graph/Graph.pdf) | [Read](DSA%20Theory%20and%20Algorithms/Non-Linear%20Data%20Structures/Graph/Graph-Algorithms.pdf) |
+| **Fenwick & Segment Tree** | [27](DSA%20Patterns/FSTrees) | [Read](DSA%20Theory%20and%20Algorithms/Non-Linear%20Data%20Structures/Fenwick%20and%20Segment%20Tree/F%26STree.pdf) | [Read](DSA%20Theory%20and%20Algorithms/Non-Linear%20Data%20Structures/Fenwick%20and%20Segment%20Tree/F%26STree-Algorithms.pdf) |
+
+Another [53 short templates](DSA%20Patterns/Templates) cover DP, trees and graphs.
+
+## Roadmap
 
 ```mermaid
 flowchart LR
-    A(["Start"]) --> B["Phase 1<br/>Array · String · Maths · Bits"]
-    B --> C["Phase 2<br/>LL · Stack · Queue · Sort · BS"]
-    C --> D["Phase 3<br/>Recursion · Trees · Heaps · Tries"]
-    D --> E["Phase 4<br/>Greedy · DP"]
-    E --> F["Phase 5<br/>Graphs · Fenwick · Segment Tree"]
-    F --> G(["Interview Ready"])
+    A["<b>1. Foundations</b><br/>Array, String<br/>Maths, Bits"] --> B["<b>2. Core structures</b><br/>Linked List, Stack, Queue<br/>Sorting, Binary Search"]
+    B --> C["<b>3. Recursion</b><br/>Backtracking, Trees<br/>Heaps, Tries"]
+    C --> D["<b>4. Optimization</b><br/>Greedy<br/>Dynamic Programming"]
+    D --> E["<b>5. Advanced</b><br/>Graphs, Fenwick<br/>Segment Tree"]
 ```
 
----
+For each topic: read the theory, watch two or three programs, then write them in Practice mode.
 
-## ⏱️ Complexity Cheat Sheet
+## Cheat sheet
 
-<details open>
-<summary><b>📦 Data structure operations (average case)</b></summary>
+<details>
+<summary><b>Data structure operations</b> (average case)</summary>
+
+<br>
 
 | Structure | Access | Search | Insert | Delete |
 |:--|:-:|:-:|:-:|:-:|
 | Array | `O(1)` | `O(n)` | `O(n)` | `O(n)` |
-| Linked List | `O(n)` | `O(n)` | `O(1)`* | `O(1)`* |
-| Stack / Queue | `O(n)` | `O(n)` | `O(1)` | `O(1)` |
-| Hash Table | n/a | `O(1)` | `O(1)` | `O(1)` |
+| Linked list | `O(n)` | `O(n)` | `O(1)` * | `O(1)` * |
+| Stack or queue | `O(n)` | `O(n)` | `O(1)` | `O(1)` |
+| Hash table | n/a | `O(1)` | `O(1)` | `O(1)` |
 | Balanced BST | `O(log n)` | `O(log n)` | `O(log n)` | `O(log n)` |
-| Binary Heap | n/a | `O(n)` | `O(log n)` | `O(log n)` |
+| Binary heap | n/a | `O(n)` | `O(1)` | `O(log n)` |
 | Trie | n/a | `O(L)` | `O(L)` | `O(L)` |
 
-<sub>* when the node/position is already known. `L` = key length.</sub>
+\* when the position is already known. `L` is the key length. A single heap insert is `O(log n)` in the worst case.
 
 </details>
 
 <details>
-<summary><b>📶 Sorting algorithms</b></summary>
+<summary><b>Sorting algorithms</b></summary>
+
+<br>
 
 | Algorithm | Best | Average | Worst | Space | Stable |
 |:--|:-:|:-:|:-:|:-:|:-:|
-| Bubble Sort | `O(n)` | `O(n²)` | `O(n²)` | `O(1)` | ✅ |
-| Insertion Sort | `O(n)` | `O(n²)` | `O(n²)` | `O(1)` | ✅ |
-| Selection Sort | `O(n²)` | `O(n²)` | `O(n²)` | `O(1)` | ❌ |
-| Merge Sort | `O(n log n)` | `O(n log n)` | `O(n log n)` | `O(n)` | ✅ |
-| Quick Sort | `O(n log n)` | `O(n log n)` | `O(n²)` | `O(log n)` | ❌ |
-| Heap Sort | `O(n log n)` | `O(n log n)` | `O(n log n)` | `O(1)` | ❌ |
+| Bubble | `O(n)` | `O(n²)` | `O(n²)` | `O(1)` | Yes |
+| Insertion | `O(n)` | `O(n²)` | `O(n²)` | `O(1)` | Yes |
+| Selection | `O(n²)` | `O(n²)` | `O(n²)` | `O(1)` | No |
+| Merge | `O(n log n)` | `O(n log n)` | `O(n log n)` | `O(n)` | Yes |
+| Quick | `O(n log n)` | `O(n log n)` | `O(n²)` | `O(log n)` | No |
+| Heap | `O(n log n)` | `O(n log n)` | `O(n log n)` | `O(1)` | No |
 
 </details>
 
 <details>
-<summary><b>🕸️ Graph algorithms</b></summary>
+<summary><b>Graph algorithms</b></summary>
 
-| Algorithm | Purpose | Time |
+<br>
+
+| Algorithm | Use it for | Time |
 |:--|:--|:-:|
-| BFS / DFS | Traversal | `O(V + E)` |
-| Dijkstra (min-heap) | Shortest path, non-negative weights | `O((V + E) log V)` |
-| Bellman-Ford | Shortest path, negative weights | `O(V · E)` |
-| Floyd-Warshall | All-pairs shortest path | `O(V³)` |
-| Kruskal / Prim | Minimum spanning tree | `O(E log V)` |
-| Topological Sort | Ordering a DAG | `O(V + E)` |
+| BFS, DFS | Traversal | `O(V + E)` |
+| Topological sort | Ordering a DAG | `O(V + E)` |
+| Dijkstra with a min-heap | Shortest paths, no negative weights | `O((V + E) log V)` |
+| Bellman-Ford | Shortest paths with negative weights | `O(V · E)` |
+| Floyd-Warshall | Shortest paths between all pairs | `O(V³)` |
+| Kruskal, Prim with a heap | Minimum spanning tree | `O(E log V)` |
 
 </details>
 
----
+## How it works
 
-## 😂 Meme Corner
-
-> *Because suffering through DSA is easier with a laugh.*
-
-| Topic | The meme |
-|:--|:--|
-| **Brute force** | Me: three nested loops, `O(n³)`. Interviewer: *"Can we do better?"* |
-| **Recursion** | To understand recursion, first understand recursion. |
-| **Dynamic Programming** | `fib(50)` without memo: laptop fan takes off. With memo: 1 ms. *"Why compute twice?"* |
-| **Off-by-one** | 0-indexed? 1-indexed? Inclusive? Exclusive? *Yes.* |
-| **Graphs** | Trees have no cycles. Graphs: cycles are a feature, not a bug. |
-
----
-
-## 🚀 Getting Started
-
-```bash
-git clone https://github.com/sahastraWin/DSA-Algorithms-Theories.git
-cd DSA-Algorithms-Theories
+```mermaid
+flowchart LR
+    F["C++ file"] --> I["Add recording calls"] --> G["Compile with g++ and run"] --> R["Recorded steps"] --> V["Animation, table and call tree"]
+    F --> N["Notes on the site"]
+    F --> P["PDF notes"]
 ```
 
-Or grab a single note: open any PDF from the tables above and use the download icon on GitHub.
+```text
+DSA Patterns/                 the C++ programs, one folder per topic
+DSA Theory and Algorithms/    the PDF notes, built from the notes and programs
+content/notes/                the text of the notes
+data/                         titles, tips and sample input
+src/                          the site
+tracer/                       the C++ header that records a run
+scripts/                      tests and the PDF builder
+```
 
-**Suggested workflow**
+A recording stops after 1,500 steps. For longer programs, use **Record** to follow a single function.
 
-1. 📖 Pick a topic and read its **Theory** note first
-2. ⚙️ Move to the **Algorithms** note and trace each pattern by hand
-3. 💻 Re-implement the patterns from memory in your favorite language
-4. 🔁 Revisit the cheat sheet before interviews
+### Add or change a program
 
-## 🤝 Contributing
+1. Save a `.cpp` file in `DSA Patterns`, for example `Graph/Exercises/23_my_idea.cpp`. The site picks it up within a few seconds.
+2. If it reads input, add a sample to `data/stdin.json`.
+3. Run `npm run notes:pdf` to update the PDFs. This also needs Python with [Playwright](https://playwright.dev/python/).
 
-Spotted a typo, a missing edge case, or a cleaner explanation? Contributions are welcome.
+| Command | What it does |
+|:--|:--|
+| `npm run notes:check` | Lists the PDFs that are older than the code or notes |
+| `npm run notes:pdf` | Rebuilds those PDFs |
+| `npm test` | Records every program and compares its output with a normal run |
+| `npm run test:views` | Draws sampled steps of every program to find broken views |
 
-1. 🍴 Fork the repository
-2. 🌿 Create a branch: `git checkout -b improve/topic-name`
-3. 💾 Commit your changes: `git commit -m "Improve <topic> notes"`
-4. 🚀 Push and open a Pull Request
+## Contributing
 
----
+Corrections, clearer explanations and new programs are welcome. Open an issue, or fork the repository and send a pull request.
 
 <div align="center">
+<br>
 
-[![GitHub](https://img.shields.io/badge/GitHub-sahastraWin-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sahastraWin)
+Made by [**Sahastrajeet Hardaha**](https://github.com/sahastraWin)
 
-**Sahastrajeet Hardaha**
-
-If this vault helped your prep, drop a ⭐. It keeps the notes growing!
-
-<sub>Made with ☕, 🧠, and an unhealthy number of `visited[]` arrays.</sub>
+<sub>If it helped you, a star helps others find it.</sub>
 
 </div>

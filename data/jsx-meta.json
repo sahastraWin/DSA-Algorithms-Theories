@@ -1,0 +1,1754 @@
+{
+ "String/24_sa_lcp_queries.cpp": {
+  "algorithm": "Suffix Array + LCP (Queries)",
+  "category": "Suffix Structures",
+  "function": "Answer LCP / distinct substring / string search queries using SA + LCP + RMQ.",
+  "type": "Suffix Structure / RMQ"
+ },
+ "String/25_suffix_tree.cpp": {
+  "algorithm": "Suffix Tree",
+  "category": "Suffix Structures",
+  "function": "Compressed trie of all suffixes enabling O(m) pattern search and complex queries.",
+  "type": "Compressed Trie"
+ },
+ "String/26_suffix_automaton.cpp": {
+  "algorithm": "Suffix Automaton (SAM)",
+  "category": "Suffix Structures",
+  "function": "Minimal DFA accepting all substrings; supports O(n) construction and rich queries.",
+  "type": "Automaton"
+ },
+ "String/01_string_traversal.cpp": {
+  "algorithm": "String Traversal",
+  "category": "Basic String Operations",
+  "function": "Iterate over each character; foundation of all string problems.",
+  "type": "Brute Force"
+ },
+ "String/02_string_reversal.cpp": {
+  "algorithm": "String Reversal",
+  "category": "Basic String Operations",
+  "function": "Reverse a string in-place using two-pointer swap technique.",
+  "type": "Two Pointers"
+ },
+ "String/03_palindrome_check.cpp": {
+  "algorithm": "Palindrome Check",
+  "category": "Basic String Operations",
+  "function": "Verify if a string reads the same forwards and backwards.",
+  "type": "Two Pointers"
+ },
+ "String/04_anagram_check.cpp": {
+  "algorithm": "Anagram Check",
+  "category": "Basic String Operations",
+  "function": "Determine if two strings contain identical character frequencies.",
+  "type": "Hashing / Sorting"
+ },
+ "String/05_string_rotation_check.cpp": {
+  "algorithm": "String Rotation Check",
+  "category": "Basic String Operations",
+  "function": "Check if one string is a rotation of another via concatenation trick.",
+  "type": "Concatenation Trick"
+ },
+ "String/06_character_frequency_count.cpp": {
+  "algorithm": "Character Frequency Count",
+  "category": "Basic String Operations",
+  "function": "Count occurrences of each character using a hash map or array.",
+  "type": "Hashing"
+ },
+ "String/07_naive_brute_force_search.cpp": {
+  "algorithm": "Naive / Brute Force Search",
+  "category": "Pattern Matching",
+  "function": "Find a pattern in text by sliding and comparing character-by-character.",
+  "type": "Brute Force"
+ },
+ "String/08_kmp_algorithm.cpp": {
+  "algorithm": "KMP Algorithm",
+  "category": "Pattern Matching",
+  "function": "Skip redundant comparisons using a precomputed failure/prefix function.",
+  "type": "Preprocessing / DP"
+ },
+ "String/09_rabin_karp_algorithm.cpp": {
+  "algorithm": "Rabin-Karp Algorithm",
+  "category": "Pattern Matching",
+  "function": "Use rolling hash to check pattern matches in expected O(n+m) time.",
+  "type": "Rolling Hash"
+ },
+ "String/10_z_algorithm.cpp": {
+  "algorithm": "Z-Algorithm",
+  "category": "Pattern Matching",
+  "function": "Build Z-array: Z[i] = length of longest substring starting at i matching a prefix.",
+  "type": "Preprocessing"
+ },
+ "String/11_boyer_moore_algorithm.cpp": {
+  "algorithm": "Boyer-Moore Algorithm",
+  "category": "Pattern Matching",
+  "function": "Use bad-character & good-suffix heuristics to skip large sections of text.",
+  "type": "Heuristic Search"
+ },
+ "String/12_aho_corasick_algorithm.cpp": {
+  "algorithm": "Aho-Corasick Algorithm",
+  "category": "Pattern Matching",
+  "function": "Simultaneously search for multiple patterns using a trie with failure links.",
+  "type": "Automaton / Trie"
+ },
+ "String/13_longest_common_substring.cpp": {
+  "algorithm": "Longest Common Substring",
+  "category": "Substring Problems",
+  "function": "Find the longest substring present in both strings using DP or suffix structures.",
+  "type": "Dynamic Programming"
+ },
+ "String/14_longest_palindromic_substring.cpp": {
+  "algorithm": "Longest Palindromic Substring",
+  "category": "Substring Problems",
+  "function": "Find the longest contiguous palindrome using DP or Manacher's algorithm.",
+  "type": "DP / Manacher's"
+ },
+ "String/15_manachers_algorithm.cpp": {
+  "algorithm": "Manacher's Algorithm",
+  "category": "Substring Problems",
+  "function": "Find all palindromic substrings in O(n) by exploiting palindrome symmetry.",
+  "type": "Linear Preprocessing"
+ },
+ "String/16_minimum_window_substring.cpp": {
+  "algorithm": "Minimum Window Substring",
+  "category": "Substring Problems",
+  "function": "Find smallest window in text containing all characters of a pattern.",
+  "type": "Sliding Window / Hashing"
+ },
+ "String/17_longest_substring_no_repeat.cpp": {
+  "algorithm": "Longest Substring No Repeat",
+  "category": "Substring Problems",
+  "function": "Find longest substring with all unique characters using sliding window.",
+  "type": "Sliding Window"
+ },
+ "String/18_count_distinct_substrings.cpp": {
+  "algorithm": "Count Distinct Substrings",
+  "category": "Substring Problems",
+  "function": "Count all distinct substrings efficiently using suffix array + LCP.",
+  "type": "Suffix Array"
+ },
+ "String/19_polynomial_rolling_hash.cpp": {
+  "algorithm": "Polynomial Rolling Hash",
+  "category": "String Hashing",
+  "function": "Map strings to integers for O(1) substring comparison after O(n) preprocessing.",
+  "type": "Hashing"
+ },
+ "String/20_double_hashing.cpp": {
+  "algorithm": "Double Hashing",
+  "category": "String Hashing",
+  "function": "Use two independent hash functions to drastically reduce collision probability.",
+  "type": "Hashing"
+ },
+ "String/21_hash_palindrome_check.cpp": {
+  "algorithm": "Hash-based Palindrome Check",
+  "category": "String Hashing",
+  "function": "Use forward and reverse prefix hashes to check any substring palindrome in O(1).",
+  "type": "Hashing"
+ },
+ "String/22_suffix_array.cpp": {
+  "algorithm": "Suffix Array (O(n log n))",
+  "category": "Suffix Structures",
+  "function": "Lexicographically sorted array of all suffixes; backbone of many string queries.",
+  "type": "Suffix Structure"
+ },
+ "String/23_lcp_array_kasai.cpp": {
+  "algorithm": "LCP Array (Kasai's Algo)",
+  "category": "Suffix Structures",
+  "function": "Longest Common Prefix array; built in O(n) alongside suffix array.",
+  "type": "Suffix Structure"
+ },
+ "String/27_generalized_suffix_array.cpp": {
+  "algorithm": "Generalized Suffix Array",
+  "category": "Suffix Structures",
+  "function": "Extend suffix array to handle multiple strings simultaneously.",
+  "type": "Suffix Structure"
+ },
+ "String/28_trie_prefix_tree.cpp": {
+  "algorithm": "Trie (Prefix Tree)",
+  "category": "Trie-Based Algorithms",
+  "function": "Tree structure for O(L) insert/search; ideal for prefix queries and autocomplete.",
+  "type": "Trie"
+ },
+ "String/29_compressed_trie_patricia.cpp": {
+  "algorithm": "Compressed Trie (Patricia)",
+  "category": "Trie-Based Algorithms",
+  "function": "Space-optimized trie that merges chains of single-child nodes into edge labels.",
+  "type": "Trie / Space Opt."
+ },
+ "String/30_xor_trie.cpp": {
+  "algorithm": "XOR Trie",
+  "category": "Trie-Based Algorithms",
+  "function": "Trie on binary representations to find max/min XOR pairs in a set.",
+  "type": "Trie / Bit Manipulation"
+ },
+ "String/31_longest_common_subsequence.cpp": {
+  "algorithm": "Longest Common Subsequence",
+  "category": "String DP",
+  "function": "Find the longest subsequence (not necessarily contiguous) shared by two strings.",
+  "type": "Dynamic Programming"
+ },
+ "String/32_edit_distance.cpp": {
+  "algorithm": "Edit Distance (Levenshtein)",
+  "category": "String DP",
+  "function": "Minimum insert/delete/replace operations to transform one string into another.",
+  "type": "Dynamic Programming"
+ },
+ "String/33_wildcard_matching.cpp": {
+  "algorithm": "Wildcard Matching (* and ?)",
+  "category": "String DP",
+  "function": "Match a string against a pattern containing '?' (any char) and '*' (any sequence).",
+  "type": "Dynamic Programming"
+ },
+ "String/34_regex_matching.cpp": {
+  "algorithm": "Regex Matching (. and *)",
+  "category": "String DP",
+  "function": "Determine if a string matches a pattern with '.' (any char) and '*' (zero or more).",
+  "type": "Dynamic Programming"
+ },
+ "String/35_palindrome_partitioning.cpp": {
+  "algorithm": "Palindrome Partitioning",
+  "category": "String DP",
+  "function": "Find minimum cuts to split a string so every part is a palindrome.",
+  "type": "Dynamic Programming"
+ },
+ "String/36_scramble_string.cpp": {
+  "algorithm": "Scramble String",
+  "category": "String DP",
+  "function": "Determine if one string is a scrambled version of another via recursive splitting.",
+  "type": "Dynamic Programming"
+ },
+ "String/37_interleaving_strings.cpp": {
+  "algorithm": "Interleaving Strings",
+  "category": "String DP",
+  "function": "Check if string C is formed by interleaving characters of strings A and B.",
+  "type": "Dynamic Programming"
+ },
+ "String/38_lyndon_factorization_duval.cpp": {
+  "algorithm": "Lyndon Factorization (Duval)",
+  "category": "Advanced / CP Strings",
+  "function": "Decompose a string into lexicographically non-increasing Lyndon words in O(n).",
+  "type": "String Decomposition"
+ },
+ "String/39_booths_algorithm.cpp": {
+  "algorithm": "Booth's Algorithm",
+  "category": "Advanced / CP Strings",
+  "function": "Find the lexicographically smallest rotation of a string in O(n).",
+  "type": "Greedy / Two Pointers"
+ },
+ "String/40_string_hashing_segtree.cpp": {
+  "algorithm": "String Hashing + Seg Tree",
+  "category": "Advanced / CP Strings",
+  "function": "Combine polynomial hashing with segment tree for range substring hash queries.",
+  "type": "Hashing / Seg Tree"
+ },
+ "String/41_eertree_palindromic_tree.cpp": {
+  "algorithm": "Eertree (Palindromic Tree)",
+  "category": "Advanced / CP Strings",
+  "function": "Implicit trie of all distinct palindromic substrings built in O(n).",
+  "type": "Palindromic Automaton"
+ },
+ "String/42_heavy_path_on_trie.cpp": {
+  "algorithm": "Heavy Path on Trie",
+  "category": "Advanced / CP Strings",
+  "function": "Apply heavy-light decomposition on tries for efficient path update/query.",
+  "type": "Advanced Tree / Trie"
+ },
+ "String/43_burrows_wheeler_transform.cpp": {
+  "algorithm": "Burrows-Wheeler Transform",
+  "category": "Advanced / CP Strings",
+  "function": "Reversible string permutation that groups similar characters for compression (bzip2).",
+  "type": "Transform"
+ },
+ "String/44_bitset_string_matching.cpp": {
+  "algorithm": "Bitset String Matching",
+  "category": "Advanced / CP Strings",
+  "function": "Use bitset operations to accelerate multi-pattern matching in O(n·m/64).",
+  "type": "Bitset Optimization"
+ },
+ "String/45_sparse_table_lcp.cpp": {
+  "algorithm": "Sparse Table on LCP",
+  "category": "Advanced / CP Strings",
+  "function": "Use RMQ with sparse table on LCP array for O(1) LCP queries between any two suffixes.",
+  "type": "RMQ / Sparse Table"
+ },
+ "DP/Exercises/01_Fibonacci_ClimbingStairs.cpp": {
+  "algorithm": "Fibonacci / Climbing Stairs",
+  "category": "Linear DP",
+  "function": "Basic 1D recurrence for ways to reach a state.",
+  "type": "dp[i] = dp[i-1] + dp[i-2]"
+ },
+ "DP/Exercises/02_HouseRobber_MaxWeightIS.cpp": {
+  "algorithm": "House Robber / Max Weight IS",
+  "category": "Linear DP",
+  "function": "Maximize sum without adjacent elements.",
+  "type": "dp[i] = max(dp[i-1], val + dp[i-2])"
+ },
+ "DP/Exercises/03_LongestIncreasingSubsequence.cpp": {
+  "algorithm": "Longest Increasing Subsequence (LIS)",
+  "category": "Linear DP",
+  "function": "Find the longest strictly increasing subsequence.",
+  "type": "dp[i] = LIS ending at index i"
+ },
+ "DP/Exercises/04_RussianDollEnvelopes.cpp": {
+  "algorithm": "Russian Doll Envelopes",
+  "category": "Linear DP",
+  "function": "2D version of LIS (sorting + LIS).",
+  "type": "dp[i] after sorting by width"
+ },
+ "DP/Exercises/05_LongestCommonSubsequence.cpp": {
+  "algorithm": "Longest Common Subsequence (LCS)",
+  "category": "Strings & Sequences",
+  "function": "Find longest shared subsequence between two strings.",
+  "type": "dp[i][j] for s1[0...i] and s2[0...j]"
+ },
+ "DP/Exercises/06_EditDistance.cpp": {
+  "algorithm": "Edit Distance (Levenshtein)",
+  "category": "Strings & Sequences",
+  "function": "Min operations to transform one string to another.",
+  "type": "dp[i][j] (Insert/Delete/Replace)"
+ },
+ "DP/Exercises/07_LongestPalindromicSubsequence.cpp": {
+  "algorithm": "Longest Palindromic Subsequence",
+  "category": "Strings & Sequences",
+  "function": "Max length of a subsequence that reads same forward.",
+  "type": "dp[i][j] for range [i, j]"
+ },
+ "DP/Exercises/08_WildcardRegexMatching.cpp": {
+  "algorithm": "Wildcard / Regex Matching",
+  "category": "Strings & Sequences",
+  "function": "Match strings with *, ?, or . patterns.",
+  "type": "dp[i][j] for string index and pattern index"
+ },
+ "DP/Exercises/09_DistinctSubsequences.cpp": {
+  "algorithm": "Distinct Subsequences",
+  "category": "Strings & Sequences",
+  "function": "Count how many times string T appears in string S.",
+  "type": "dp[i][j]"
+ },
+ "DP/Exercises/10_Knapsack01.cpp": {
+  "algorithm": "0/1 Knapsack",
+  "category": "Knapsack Variants",
+  "function": "Pick items with weight/value (no repeats).",
+  "type": "dp[i][w] = max(dp[i-1][w], v + dp[i-1][w-wt])"
+ },
+ "DP/Exercises/11_UnboundedKnapsack.cpp": {
+  "algorithm": "Unbounded Knapsack",
+  "category": "Knapsack Variants",
+  "function": "Pick items with repetition allowed.",
+  "type": "dp[w] = max(dp[w], v + dp[w-wt])"
+ },
+ "DP/Exercises/12_CoinChange_MinCoins.cpp": {
+  "algorithm": "Coin Change (Min Coins)",
+  "category": "Knapsack Variants",
+  "function": "Minimum number of coins to make a total.",
+  "type": "dp[amount] = min(dp[amount], 1 + dp[rem])"
+ },
+ "DP/Exercises/13_SubsetSum_Partition.cpp": {
+  "algorithm": "Subset Sum / Partition",
+  "category": "Knapsack Variants",
+  "function": "Determine if a target sum can be formed.",
+  "type": "dp[sum] (Boolean)"
+ },
+ "DP/Exercises/14_MinimumPathSum.cpp": {
+  "algorithm": "Minimum Path Sum",
+  "category": "Grid & Matrix",
+  "function": "Find the cheapest path in a weighted grid.",
+  "type": "dp[i][j] = grid[i][j] + min(up, left)"
+ },
+ "DP/Exercises/15_UniquePaths_Obstacles.cpp": {
+  "algorithm": "Unique Paths (with Obstacles)",
+  "category": "Grid & Matrix",
+  "function": "Count ways to reach destination in a grid.",
+  "type": "dp[i][j] = dp[i-1][j] + dp[i][j-1]"
+ },
+ "DP/Exercises/16_MaximalSquare.cpp": {
+  "algorithm": "Maximal Square",
+  "category": "Grid & Matrix",
+  "function": "Find the largest square of 1s in a matrix.",
+  "type": "dp[i][j] = 1 + min(top, left, diag)"
+ },
+ "DP/Exercises/17_DungeonGame.cpp": {
+  "algorithm": "Dungeon Game",
+  "category": "Grid & Matrix",
+  "function": "Calculate min health needed to reach the end.",
+  "type": "Bottom-Up Grid DP"
+ },
+ "DP/Exercises/18_MatrixChainMultiplication.cpp": {
+  "algorithm": "Matrix Chain Multiplication",
+  "category": "Interval DP",
+  "function": "Optimize the order of associative operations.",
+  "type": "dp[i][j] = min(dp[i][k] + dp[k+1][j] + cost)"
+ },
+ "DP/Exercises/19_BurstBalloons.cpp": {
+  "algorithm": "Burst Balloons",
+  "category": "Interval DP",
+  "function": "Maximize points by popping in optimal order.",
+  "type": "dp[i][j] (Range-based)"
+ },
+ "DP/Exercises/20_PalindromePartitioningII.cpp": {
+  "algorithm": "Palindrome Partitioning II",
+  "category": "Interval DP",
+  "function": "Minimum cuts needed to make all parts palindromes.",
+  "type": "dp[i][j] or dp[i] with precomputed table"
+ },
+ "DP/Exercises/21_TreeDiameter.cpp": {
+  "algorithm": "Tree Diameter",
+  "category": "Tree DP",
+  "function": "Longest distance between any two nodes.",
+  "type": "dp[u] stores max height from node u"
+ },
+ "DP/Exercises/22_MaximumPathSum_Tree.cpp": {
+  "algorithm": "Maximum Path Sum (Tree)",
+  "category": "Tree DP",
+  "function": "Max sum path starting from any node to any node.",
+  "type": "max(left_gain + right_gain + node.val)"
+ },
+ "DP/Exercises/23_VertexCover_IndependentSet.cpp": {
+  "algorithm": "Vertex Cover / Independent Set",
+  "category": "Tree DP",
+  "function": "Optimization problems on tree structures.",
+  "type": "dp[u][state] (0 = not included, 1 = included)"
+ },
+ "DP/Exercises/24_BitmaskDP_HeldKarp_TSP.cpp": {
+  "algorithm": "Bitmask DP (Held-Karp)",
+  "category": "Advanced DP",
+  "function": "Solve TSP or assignment problems (N≤20).",
+  "type": "dp[mask][last_city]"
+ },
+ "DP/Exercises/25_DigitDP.cpp": {
+  "algorithm": "Digit DP",
+  "category": "Advanced DP",
+  "function": "Count numbers in range [L,R] with properties.",
+  "type": "dp[index][tight_constraint][sum/rem]"
+ },
+ "DP/Exercises/26_DP_ConvexHullTrick.cpp": {
+  "algorithm": "DP with Convex Hull Trick",
+  "category": "Advanced DP",
+  "function": "Optimize O(n2) transitions to O(nlogn) or O(n).",
+  "type": "dp[i] = min(m[j]*x[i] + b[j])"
+ },
+ "DP/Exercises/27_SOS_DP_SumOverSubsets.cpp": {
+  "algorithm": "SOS DP (Sum Over Subsets)",
+  "category": "Advanced DP",
+  "function": "Efficiently sum values over all submasks.",
+  "type": "dp[mask] in O(N⋅2N)"
+ },
+ "Tree/Exercises/02_BFS_LevelOrder.cpp": {
+  "algorithm": "Breadth First Search (BFS)",
+  "category": "Traversals",
+  "function": "Visit nodes level by level (Level-order).",
+  "type": "Tree Traversal"
+ },
+ "Tree/Exercises/01_DFS_Traversals.cpp": {
+  "algorithm": "Depth First Search (DFS)",
+  "category": "Traversals",
+  "function": "Visit nodes by going deep first (Pre/In/Post order).",
+  "type": "Tree Traversal"
+ },
+ "Tree/Exercises/03_Euler_Tour.cpp": {
+  "algorithm": "Euler Tour",
+  "category": "Traversals",
+  "function": "Flatten a tree into an array using DFS entry/exit times.",
+  "type": "CP Technique"
+ },
+ "Tree/Exercises/04_Simple_BST.cpp": {
+  "algorithm": "Simple BST",
+  "category": "Binary Search Trees",
+  "function": "Maintain ordered data for average O(logn) operations.",
+  "type": "Data Structure"
+ },
+ "Tree/Exercises/05_AVL_Tree.cpp": {
+  "algorithm": "AVL / Red-Black Tree",
+  "category": "Binary Search Trees",
+  "function": "Standard self-balancing BST structures.",
+  "type": "Balanced BST"
+ },
+ "Tree/Exercises/24_Splay_Tree.cpp": {
+  "algorithm": "Splay Tree",
+  "category": "Binary Search Trees",
+  "function": "Self-adjusting BST that moves accessed elements to the root.",
+  "type": "Balanced BST"
+ },
+ "Tree/Exercises/06_Treap.cpp": {
+  "algorithm": "Treap (Tree + Heap)",
+  "category": "Binary Search Trees",
+  "function": "Randomized BST that maintains heap priority.",
+  "type": "Randomized Structure"
+ },
+ "Tree/Exercises/07_Segment_Tree.cpp": {
+  "algorithm": "Segment Tree",
+  "category": "Range Queries",
+  "function": "Support range queries and point/range updates in O(logn).",
+  "type": "Data Structure"
+ },
+ "Tree/Exercises/08_Lazy_Propagation.cpp": {
+  "algorithm": "Lazy Propagation",
+  "category": "Range Queries",
+  "function": "Optimize range updates in Segment Trees to O(logn).",
+  "type": "Optimization"
+ },
+ "Tree/Exercises/09_Fenwick_Tree_BIT.cpp": {
+  "algorithm": "Fenwick Tree (BIT)",
+  "category": "Range Queries",
+  "function": "Efficiently update elements and calculate prefix sums.",
+  "type": "Data Structure"
+ },
+ "Tree/Exercises/10_Persistent_Segment_Tree.cpp": {
+  "algorithm": "Persistent Segment Tree",
+  "category": "Range Queries",
+  "function": "Access and update previous versions of a Segment Tree.",
+  "type": "Advanced CP"
+ },
+ "Tree/Exercises/11_LCA_Naive.cpp": {
+  "algorithm": "Lowest Common Ancestor (LCA)",
+  "category": "Path & Connectivity",
+  "function": "Find the deepest common ancestor of two nodes.",
+  "type": "Tree Algorithm"
+ },
+ "Tree/Exercises/12_Binary_Lifting_LCA.cpp": {
+  "algorithm": "Binary Lifting",
+  "category": "Path & Connectivity",
+  "function": "Jump up tree levels in powers of 2 for fast queries.",
+  "type": "Optimization"
+ },
+ "Tree/Exercises/13_Heavy_Light_Decomposition.cpp": {
+  "algorithm": "Heavy-Light Decomposition",
+  "category": "Path & Connectivity",
+  "function": "Decompose a tree into paths for range queries on paths.",
+  "type": "Tree Decomposition"
+ },
+ "Tree/Exercises/14_Centroid_Decomposition.cpp": {
+  "algorithm": "Centroid Decomposition",
+  "category": "Path & Connectivity",
+  "function": "Divide and conquer by splitting the tree at its centroid.",
+  "type": "Tree Decomposition"
+ },
+ "Tree/Exercises/15_Link_Cut_Tree.cpp": {
+  "algorithm": "Link-Cut Tree",
+  "category": "Path & Connectivity",
+  "function": "Maintain a forest of trees under link and cut operations.",
+  "type": "Dynamic Tree"
+ },
+ "Tree/Exercises/16_Mo_On_Trees.cpp": {
+  "algorithm": "Mo's on Trees",
+  "category": "Path & Connectivity",
+  "function": "Applying Mo's algorithm on tree paths using Euler Tour.",
+  "type": "Advanced CP"
+ },
+ "Tree/Exercises/17_Trie_XOR_Trie.cpp": {
+  "algorithm": "Trie (Prefix Tree)",
+  "category": "Specialized Trees",
+  "function": "Store strings sharing common prefixes.",
+  "type": "Data Structure"
+ },
+ "Tree/Exercises/18_Aho_Corasick.cpp": {
+  "algorithm": "Aho-Corasick",
+  "category": "Specialized Trees",
+  "function": "Automaton-based multi-pattern matching using Tries.",
+  "type": "String / Tree"
+ },
+ "Tree/Exercises/19_Huffman_Tree.cpp": {
+  "algorithm": "Huffman Tree",
+  "category": "Specialized Trees",
+  "function": "Optimal binary tree for data compression.",
+  "type": "Greedy / Coding"
+ },
+ "Tree/Exercises/20_Tree_Diameter.cpp": {
+  "algorithm": "Diameter of Tree",
+  "category": "Tree Properties",
+  "function": "Calculate the longest path between any two nodes.",
+  "type": "Tree Algorithm"
+ },
+ "Tree/Exercises/21_Tree_Isomorphism.cpp": {
+  "algorithm": "Tree Isomorphism",
+  "category": "Tree Properties",
+  "function": "Determine if two trees have the same structure.",
+  "type": "Tree Algorithm"
+ },
+ "Tree/Exercises/22_Tree_DP_Max_Independent_Set.cpp": {
+  "algorithm": "Tree DP",
+  "category": "Tree Properties",
+  "function": "Dynamic programming on tree nodes (e.g., Max Independent Set).",
+  "type": "DP Technique"
+ },
+ "Tree/Exercises/23_Matrix_Tree_Theorem.cpp": {
+  "algorithm": "Matrix Tree Theorem",
+  "category": "Tree Properties",
+  "function": "Calculate the number of spanning trees in a graph.",
+  "type": "Algebraic Theory"
+ },
+ "Graph/Exercises/01_bfs_breadth_first_search.cpp": {
+  "algorithm": "BFS (Breadth-First Search)",
+  "category": "Traversal & Search",
+  "function": "Basic level-by-level graph traversal.",
+  "type": "Uninformed Search"
+ },
+ "Graph/Exercises/02_dfs_depth_first_search.cpp": {
+  "algorithm": "DFS (Depth-First Search)",
+  "category": "Traversal & Search",
+  "function": "Basic depth-first graph traversal.",
+  "type": "Uninformed Search"
+ },
+ "Graph/Exercises/03_flood_fill_algorithm.cpp": {
+  "algorithm": "Flood Fill Algorithm",
+  "category": "Traversal & Search",
+  "function": "Identify and fill a connected region in a grid/graph.",
+  "type": "Traversal (DFS/BFS application)"
+ },
+ "Graph/Exercises/04_iddfs_iterative_deepening.cpp": {
+  "algorithm": "IDDFS (Iterative Deepening DFS)",
+  "category": "Traversal & Search",
+  "function": "Complete, memory-efficient search.",
+  "type": "Uninformed Search"
+ },
+ "Graph/Exercises/05_a_star_search_algorithm.cpp": {
+  "algorithm": "A* Search Algorithm",
+  "category": "Traversal & Search",
+  "function": "Optimal pathfinding on weighted graphs/grids.",
+  "type": "Informed Search (Heuristic)"
+ },
+ "Graph/Exercises/06_dijkstra_shortest_path.cpp": {
+  "algorithm": "Dijkstra's Algorithm",
+  "category": "Shortest Path",
+  "function": "Single-source shortest path (Non-negative weights).",
+  "type": "Greedy"
+ },
+ "Graph/Exercises/07_bellman_ford_algorithm.cpp": {
+  "algorithm": "Bellman-Ford Algorithm",
+  "category": "Shortest Path",
+  "function": "Single-source shortest path (Allows negative weights).",
+  "type": "Dynamic Programming"
+ },
+ "Graph/Exercises/08_spfa_shortest_path_faster.cpp": {
+  "algorithm": "SPFA (Shortest Path Faster Algorithm)",
+  "category": "Shortest Path",
+  "function": "Single-source shortest path (Allows negative weights).",
+  "type": "Optimization of Bellman-Ford"
+ },
+ "Graph/Exercises/09_floyd_warshall_all_pairs.cpp": {
+  "algorithm": "Floyd-Warshall Algorithm",
+  "category": "Shortest Path",
+  "function": "All-pairs shortest paths.",
+  "type": "Dynamic Programming"
+ },
+ "Graph/Exercises/10_prim_mst_algorithm.cpp": {
+  "algorithm": "Prim's Algorithm",
+  "category": "Minimum Spanning Tree",
+  "function": "Find the minimum cost tree connecting all vertices.",
+  "type": "Greedy"
+ },
+ "Graph/Exercises/11_kruskal_mst_algorithm.cpp": {
+  "algorithm": "Kruskal's Algorithm",
+  "category": "Minimum Spanning Tree",
+  "function": "Find the minimum cost tree connecting all vertices.",
+  "type": "Greedy (Uses DSU)"
+ },
+ "Graph/Exercises/12_topological_sort_dfs.cpp": {
+  "algorithm": "Topological Sort Algorithm",
+  "category": "Connectivity & Cycles",
+  "function": "Linear ordering of vertices in a DAG.",
+  "type": "DFS/Ordering"
+ },
+ "Graph/Exercises/13_kahn_topological_sort_bfs.cpp": {
+  "algorithm": "Kahn's Algorithm",
+  "category": "Connectivity & Cycles",
+  "function": "Linear ordering of vertices in a DAG (using in-degree).",
+  "type": "BFS/Ordering"
+ },
+ "Graph/Exercises/14_kosaraju_scc.cpp": {
+  "algorithm": "Kosaraju's Algorithm",
+  "category": "Connectivity & Cycles",
+  "function": "Find Strongly Connected Components (SCCs).",
+  "type": "Double DFS"
+ },
+ "Graph/Exercises/15_tarjan_scc.cpp": {
+  "algorithm": "Tarjan's Algorithm",
+  "category": "Connectivity & Cycles",
+  "function": "Find Strongly Connected Components (SCCs).",
+  "type": "Single DFS"
+ },
+ "Graph/Exercises/16_ford_fulkerson_max_flow.cpp": {
+  "algorithm": "Ford-Fulkerson Algorithm",
+  "category": "Maximum Flow & Matching",
+  "function": "Max flow from source to sink (General framework).",
+  "type": "Augmenting Path"
+ },
+ "Graph/Exercises/17_edmonds_karp_max_flow.cpp": {
+  "algorithm": "Edmonds-Karp Algorithm",
+  "category": "Maximum Flow & Matching",
+  "function": "Max flow (Ford-Fulkerson variant using BFS).",
+  "type": "Augmenting Path"
+ },
+ "Graph/Exercises/18_dinic_max_flow.cpp": {
+  "algorithm": "Dinic's Algorithm",
+  "category": "Maximum Flow & Matching",
+  "function": "Max flow (Advanced layered graph technique).",
+  "type": "Augmenting Path"
+ },
+ "Graph/Exercises/19_hopcroft_karp_bipartite_matching.cpp": {
+  "algorithm": "Hopcroft-Karp Algorithm",
+  "category": "Maximum Flow & Matching",
+  "function": "Maximum matching in bipartite graphs.",
+  "type": "Augmenting Path (Specialized)"
+ },
+ "Graph/Exercises/20_chinese_postman_problem.cpp": {
+  "algorithm": "Chinese Postman Problem",
+  "category": "Specialized Problems",
+  "function": "Find the shortest closed tour visiting every edge.",
+  "type": "Eulerian/Matching"
+ },
+ "Graph/Exercises/21_tsp_held_karp_dp.cpp": {
+  "algorithm": "TSP Algorithms (e.g., Held-Karp)",
+  "category": "Specialized Problems",
+  "function": "Find the shortest closed tour visiting every vertex.",
+  "type": "NP-hard / Dynamic Programming"
+ },
+ "Graph/Exercises/22_prufer_sequence_algorithm.cpp": {
+  "algorithm": "Prufer Sequence Algorithm",
+  "category": "Specialized Problems",
+  "function": "Bijective mapping between labeled trees and sequences.",
+  "type": "Graph Theory (Combinatorial)"
+ },
+ "Array/Exercises/01_linear_search.cpp": {
+  "algorithm": "Linear Search",
+  "category": "Searching",
+  "function": "Find an element by checking every item sequentially.",
+  "type": "Brute Force"
+ },
+ "Array/Exercises/02_binary_search.cpp": {
+  "algorithm": "Binary Search",
+  "category": "Searching",
+  "function": "Find an element in a sorted array by repeated halving.",
+  "type": "Divide & Conquer"
+ },
+ "Array/Exercises/03_ternary_search.cpp": {
+  "algorithm": "Ternary Search",
+  "category": "Searching",
+  "function": "Find an element by dividing the range into three parts.",
+  "type": "Divide & Conquer"
+ },
+ "Array/Exercises/04_kadanes_algorithm.cpp": {
+  "algorithm": "Kadane's Algorithm",
+  "category": "Subarray & Range",
+  "function": "Find the maximum sum of a contiguous subarray.",
+  "type": "Dynamic Programming"
+ },
+ "Array/Exercises/05_sliding_window.cpp": {
+  "algorithm": "Sliding Window",
+  "category": "Subarray & Range",
+  "function": "Optimize subarray/substring problems using a moving window.",
+  "type": "Optimization Technique"
+ },
+ "Array/Exercises/06_prefix_sum.cpp": {
+  "algorithm": "Prefix Sum",
+  "category": "Subarray & Range",
+  "function": "Precompute cumulative sums for range sum queries.",
+  "type": "Preprocessing"
+ },
+ "Array/Exercises/07_difference_array.cpp": {
+  "algorithm": "Difference Array",
+  "category": "Subarray & Range",
+  "function": "Perform efficient range updates.",
+  "type": "Preprocessing"
+ },
+ "Array/Exercises/08_mos_algorithm.cpp": {
+  "algorithm": "Mo's Algorithm",
+  "category": "Subarray & Range",
+  "function": "Handle offline range queries efficiently.",
+  "type": "Square Root Decomposition"
+ },
+ "Array/Exercises/09_suffix_array.cpp": {
+  "algorithm": "Suffix Array",
+  "category": "String Algorithms",
+  "function": "A sorted array of all suffixes of a string.",
+  "type": "String Processing"
+ },
+ "Array/Exercises/10_line_sweep.cpp": {
+  "algorithm": "Line Sweep",
+  "category": "Geometry / Intervals",
+  "function": "Process events as a vertical line moves across the plane.",
+  "type": "Geometric / Sorting"
+ },
+ "Array/Exercises/11_merge_intervals.cpp": {
+  "algorithm": "Merge Intervals",
+  "category": "Geometry / Intervals",
+  "function": "Combine overlapping intervals into a single interval.",
+  "type": "Sorting / Greedy"
+ },
+ "Array/Exercises/12_two_pointers_two_sum.cpp": {
+  "algorithm": "Two Sum (Two Pointers)",
+  "category": "Two Pointers",
+  "function": "Use two indices to process a sorted array efficiently.",
+  "type": "Two Pointers"
+ },
+ "Array/Exercises/14_trapping_rain_water.cpp": {
+  "algorithm": "Trapping Rain Water",
+  "category": "Two Pointers",
+  "function": "Calculate trapped water using elevation levels.",
+  "type": "Two Pointers / Stack"
+ },
+ "Array/Exercises/15_boyer_moore_voting.cpp": {
+  "algorithm": "Boyer-Moore",
+  "category": "Miscellaneous",
+  "function": "Find the majority element (appears > n/2 times).",
+  "type": "Greedy / Linear Scan"
+ },
+ "Array/Exercises/16_dutch_national_flag.cpp": {
+  "algorithm": "Dutch National Flag",
+  "category": "Miscellaneous",
+  "function": "Sort an array of 0s, 1s, and 2s in one pass.",
+  "type": "Three-way Partition"
+ },
+ "Array/Exercises/17_fisher_yates_shuffle.cpp": {
+  "algorithm": "Fisher-Yates Shuffle",
+  "category": "Miscellaneous",
+  "function": "Generate a random permutation of an array.",
+  "type": "Randomized"
+ },
+ "Array/Exercises/18_quickselect_kth_smallest.cpp": {
+  "algorithm": "Quickselect",
+  "category": "Miscellaneous",
+  "function": "Find the k-th smallest or largest element.",
+  "type": "Divide & Conquer"
+ },
+ "Maths/Exercises/01_gcd_lcm.cpp": {
+  "algorithm": "Euclidean Algorithm",
+  "category": "Number Theory",
+  "function": "Find the Greatest Common Divisor (GCD) of two numbers.",
+  "type": "Basic Math"
+ },
+ "Maths/Exercises/02_extended_euclidean.cpp": {
+  "algorithm": "Extended Euclidean",
+  "category": "Number Theory",
+  "function": "Find x,y such that ax+by=gcd(a,b).",
+  "type": "Number Theory"
+ },
+ "Maths/Exercises/03_sieve_of_eratosthenes.cpp": {
+  "algorithm": "Sieve of Eratosthenes",
+  "category": "Number Theory",
+  "function": "Efficiently find all prime numbers up to N.",
+  "type": "Primality"
+ },
+ "Maths/Exercises/04_modular_inverse.cpp": {
+  "algorithm": "Modular Inverse",
+  "category": "Number Theory",
+  "function": "Calculate a⁻¹(modm) for modular division.",
+  "type": "Modular Arithmetic"
+ },
+ "Maths/Exercises/05_chinese_remainder_theorem.cpp": {
+  "algorithm": "CRT",
+  "category": "Number Theory",
+  "function": "Solve systems of simultaneous congruences.",
+  "type": "Number Theory"
+ },
+ "Maths/Exercises/06_euler_totient.cpp": {
+  "algorithm": "Euler's Totient (ϕ)",
+  "category": "Number Theory",
+  "function": "Count numbers up to n that are coprime to n.",
+  "type": "Number Theory"
+ },
+ "Maths/Exercises/07_miller_rabin.cpp": {
+  "algorithm": "Miller-Rabin",
+  "category": "Number Theory",
+  "function": "Fast probabilistic primality testing for large numbers.",
+  "type": "Primality"
+ },
+ "Maths/Exercises/08_pollard_rho.cpp": {
+  "algorithm": "Pollard's Rho",
+  "category": "Number Theory",
+  "function": "Fast integer factorization.",
+  "type": "Factorization"
+ },
+ "Maths/Exercises/09_inclusion_exclusion.cpp": {
+  "algorithm": "Inclusion-Exclusion",
+  "category": "Combinatorics",
+  "function": "Calculate the union of multiple overlapping sets.",
+  "type": "Combinatorics"
+ },
+ "Maths/Exercises/10_catalan_numbers.cpp": {
+  "algorithm": "Catalan Numbers",
+  "category": "Combinatorics",
+  "function": "Count valid bracket sequences, triangulations, etc.",
+  "type": "Combinatorics"
+ },
+ "Maths/Exercises/11_burnside_lemma.cpp": {
+  "algorithm": "Burnside's Lemma",
+  "category": "Combinatorics",
+  "function": "Counting distinct objects under symmetry.",
+  "type": "Group Theory"
+ },
+ "Maths/Exercises/12_cross_dot_product.cpp": {
+  "algorithm": "Cross/Dot Product",
+  "category": "Geometry",
+  "function": "Determine orientation and projection of vectors.",
+  "type": "Primitive"
+ },
+ "Maths/Exercises/13_convex_hull.cpp": {
+  "algorithm": "Convex Hull",
+  "category": "Geometry",
+  "function": "Smallest convex polygon enclosing a set of points.",
+  "type": "Geometry"
+ },
+ "Maths/Exercises/14_shoelace_formula.cpp": {
+  "algorithm": "Shoelace Formula",
+  "category": "Geometry",
+  "function": "Calculate the area of any non-self-intersecting polygon.",
+  "type": "Geometry"
+ },
+ "Maths/Exercises/15_closest_pair_points.cpp": {
+  "algorithm": "Closest Pair of Points",
+  "category": "Geometry",
+  "function": "Find the minimum distance between two points in O(nlogn).",
+  "type": "Divide & Conquer"
+ },
+ "Maths/Exercises/16_ntt_polynomial_multiplication.cpp": {
+  "algorithm": "FFT / NTT",
+  "category": "Advanced CP",
+  "function": "Multiply high-degree polynomials in O(nlogn).",
+  "type": "Transformation"
+ },
+ "Maths/Exercises/17_matrix_exponentiation.cpp": {
+  "algorithm": "Matrix Exponentiation",
+  "category": "Advanced CP",
+  "function": "Compute the n-th term of linear recurrences (e.g., Fibonacci).",
+  "type": "Linear Algebra"
+ },
+ "Maths/Exercises/18_gaussian_elimination.cpp": {
+  "algorithm": "Gaussian Elimination",
+  "category": "Advanced CP",
+  "function": "Solve linear equations or find the basis of a XOR space.",
+  "type": "Linear Algebra"
+ },
+ "Maths/Exercises/19_mobius_inversion.cpp": {
+  "algorithm": "Mobius Inversion",
+  "category": "Advanced CP",
+  "function": "Advanced number theoretic sums involving divisors.",
+  "type": "Number Theory"
+ },
+ "Greedy/Exercises/01_ActivitySelection.cpp": {
+  "algorithm": "Activity Selection",
+  "category": "Classical Greedy",
+  "function": "Select the maximum number of non-overlapping activities.",
+  "type": "Greedy"
+ },
+ "Greedy/Exercises/02_FractionalKnapsack.cpp": {
+  "algorithm": "Fractional Knapsack",
+  "category": "Classical Greedy",
+  "function": "Maximize value by taking fractions of items (value/weight ratio).",
+  "type": "Greedy"
+ },
+ "Greedy/Exercises/03_HuffmanCoding.cpp": {
+  "algorithm": "Huffman Coding",
+  "category": "Classical Greedy",
+  "function": "Optimal prefix-free encoding for data compression.",
+  "type": "Greedy / Tree"
+ },
+ "Greedy/Exercises/04_KruskalMST.cpp": {
+  "algorithm": "Kruskal's Algorithm",
+  "category": "Graph - MST",
+  "function": "Builds MST by sorting edges and using Disjoint Set Union (DSU).",
+  "type": "Greedy / DSU"
+ },
+ "Greedy/Exercises/05_PrimsMST.cpp": {
+  "algorithm": "Prim's Algorithm",
+  "category": "Graph - MST",
+  "function": "Builds MST by greedily expanding from a single node.",
+  "type": "Greedy / Heap"
+ },
+ "Greedy/Exercises/06_DijkstraShortestPath.cpp": {
+  "algorithm": "Dijkstra's Algorithm",
+  "category": "Graph - Paths",
+  "function": "Shortest path from source in non-negative weighted graphs.",
+  "type": "Greedy"
+ },
+ "Greedy/Exercises/07_BoruvkaMST.cpp": {
+  "algorithm": "Borůvka's Algorithm",
+  "category": "Graph - Paths",
+  "function": "Parallel MST algorithm adding cheapest edges for components.",
+  "type": "Greedy"
+ },
+ "Greedy/Exercises/08_JobSequencing.cpp": {
+  "algorithm": "Job Sequencing",
+  "category": "CP Specific",
+  "function": "Maximize profit by scheduling jobs before deadlines.",
+  "type": "Greedy / DSU"
+ },
+ "Greedy/Exercises/09_GasStation.cpp": {
+  "algorithm": "Gas Station Problem",
+  "category": "CP Specific",
+  "function": "Determine if a circular route can be completed with limited fuel.",
+  "type": "Greedy"
+ },
+ "Greedy/Exercises/10_OptimalMergePattern.cpp": {
+  "algorithm": "Optimal Merge Pattern",
+  "category": "CP Specific",
+  "function": "Minimize cost when merging multiple sorted files.",
+  "type": "Greedy / Heap"
+ },
+ "Greedy/Exercises/11_EgyptianFractions.cpp": {
+  "algorithm": "Egyptian Fractions",
+  "category": "CP Specific",
+  "function": "Represent a fraction as a sum of unique unit fractions.",
+  "type": "Greedy / Math"
+ },
+ "Greedy/Exercises/12_MatroidGreedy.cpp": {
+  "algorithm": "Matroid Intersection",
+  "category": "Advanced CP",
+  "function": "Theoretical framework that generalizes many greedy approaches.",
+  "type": "Combinatorial"
+ },
+ "Greedy/Exercises/13_RearrangeString.cpp": {
+  "algorithm": "Rearrange String",
+  "category": "Advanced CP",
+  "function": "Reorder characters so no two identical ones are adjacent.",
+  "type": "Greedy / Heap"
+ },
+ "Greedy/Exercises/14_PoliceAndThieves.cpp": {
+  "algorithm": "Police and Thieves",
+  "category": "Advanced CP",
+  "function": "Maximize captures within a specific distance constraint.",
+  "type": "Two Pointers / Greedy"
+ },
+ "Greedy/Exercises/15_SmallestLargestNumber.cpp": {
+  "algorithm": "Smallest Number",
+  "category": "Advanced CP",
+  "function": "Greedily placing digits to meet sum and length constraints.",
+  "type": "Construction"
+ },
+ "Greedy/Exercises/16_StockBuySell.cpp": {
+  "algorithm": "Stock Buy/Sell",
+  "category": "Optimization",
+  "function": "Maximize profit by capturing all increasing price slopes.",
+  "type": "Greedy"
+ },
+ "Greedy/Exercises/17_BinarySearchGreedyCheck.cpp": {
+  "algorithm": "Greedy Check",
+  "category": "Optimization",
+  "function": "Using a greedy logic as the check(x) function in Binary Search.",
+  "type": "Search / Greedy"
+ },
+ "Stack and Queue/Exercises/01_LIFO_Stack.cpp": {
+  "algorithm": "LIFO Principle",
+  "category": "Basics - Stack",
+  "function": "Last-In-First-Out data access mechanism.",
+  "type": "Data Structure"
+ },
+ "Stack and Queue/Exercises/02_BalancedParentheses.cpp": {
+  "algorithm": "Balanced Parentheses",
+  "category": "Basics - Stack",
+  "function": "Validating nested structures (brackets, tags).",
+  "type": "Fundamental"
+ },
+ "Stack and Queue/Exercises/03_ExpressionEvaluation.cpp": {
+  "algorithm": "Expression Evaluation",
+  "category": "Basics - Stack",
+  "function": "Evaluating Postfix/Prefix (RPN) expressions.",
+  "type": "Fundamental"
+ },
+ "Stack and Queue/Exercises/04_InfixToPostfix.cpp": {
+  "algorithm": "Infix to Postfix",
+  "category": "Basics - Stack",
+  "function": "Converting math expressions using the Shunting-Yard algorithm.",
+  "type": "Fundamental"
+ },
+ "Stack and Queue/Exercises/05_MonotonicStack.cpp": {
+  "algorithm": "Monotonic Stack",
+  "category": "Advanced Stack",
+  "function": "Maintaining order to find the nearest smaller/larger element in O(1).",
+  "type": "CP Technique"
+ },
+ "Stack and Queue/Exercises/06_LargestRectangleHistogram.cpp": {
+  "algorithm": "Largest Rectangle",
+  "category": "Advanced Stack",
+  "function": "Finding the max area in a histogram using Monotonic Stacks.",
+  "type": "CP Technique"
+ },
+ "Stack and Queue/Exercises/07_MinStack_MaxStack.cpp": {
+  "algorithm": "Min-Stack / Max-Stack",
+  "category": "Advanced Stack",
+  "function": "Retrieving the min/max element in a stack in constant time.",
+  "type": "Data Structure"
+ },
+ "Stack and Queue/Exercises/08_IterativeDFS.cpp": {
+  "algorithm": "Iterative DFS",
+  "category": "Advanced Stack",
+  "function": "Using an explicit stack to prevent recursion stack overflow.",
+  "type": "Traversal"
+ },
+ "Stack and Queue/Exercises/09_FIFO_Queue.cpp": {
+  "algorithm": "FIFO Principle",
+  "category": "Basics - Queue",
+  "function": "First-In-First-Out data access mechanism.",
+  "type": "Data Structure"
+ },
+ "Stack and Queue/Exercises/10_CircularQueue.cpp": {
+  "algorithm": "Circular Queue",
+  "category": "Basics - Queue",
+  "function": "Using a fixed-size array efficiently without shifting elements.",
+  "type": "Implementation"
+ },
+ "Stack and Queue/Exercises/11_Deque.cpp": {
+  "algorithm": "Deque",
+  "category": "Basics - Queue",
+  "function": "Double-ended queue supporting O(1) operations at both ends.",
+  "type": "Data Structure"
+ },
+ "Stack and Queue/Exercises/12_PriorityQueue.cpp": {
+  "algorithm": "Priority Queue",
+  "category": "Basics - Queue",
+  "function": "Using a Heap to always access the element with highest priority.",
+  "type": "Data Structure"
+ },
+ "Stack and Queue/Exercises/13_MonotonicQueue.cpp": {
+  "algorithm": "Monotonic Queue",
+  "category": "Advanced Queue",
+  "function": "Finding the min/max in a sliding window in O(1) amortized.",
+  "type": "CP Technique"
+ },
+ "Stack and Queue/Exercises/14_ZeroOne_BFS.cpp": {
+  "algorithm": "0-1 BFS",
+  "category": "Advanced Queue",
+  "function": "Shortest path in graphs with weights 0 and 1 using a Deque.",
+  "type": "Graph Algorithm"
+ },
+ "Stack and Queue/Exercises/15_BFS.cpp": {
+  "algorithm": "BFS",
+  "category": "Advanced Queue",
+  "function": "Level-order traversal using a standard queue.",
+  "type": "Traversal"
+ },
+ "Stack and Queue/Exercises/16_DSU_Rollback.cpp": {
+  "algorithm": "DSU with Rollback",
+  "category": "CP Specific",
+  "function": "Using a stack to record and undo merges in Disjoint Set Union.",
+  "type": "Advanced CP"
+ },
+ "Stack and Queue/Exercises/17_TwoStackQueue.cpp": {
+  "algorithm": "Two-Stack Queue",
+  "category": "CP Specific",
+  "function": "Implementing a queue using two stacks (often used for functional queues).",
+  "type": "Logic"
+ },
+ "Bit Manipulation/Exercises/01_set_get_clear_toggle_bit.cpp": {
+  "algorithm": "Set / Get / Clear / Toggle",
+  "category": "Basic Operations",
+  "function": "Standard manipulation of specific bits in a number.",
+  "type": "Bitwise"
+ },
+ "Bit Manipulation/Exercises/02_check_power_of_two.cpp": {
+  "algorithm": "Check Power of 2",
+  "category": "Basic Operations",
+  "function": "Use n&(n−1) to check if a number is a power of 2.",
+  "type": "Bitwise Trick"
+ },
+ "Bit Manipulation/Exercises/03_count_set_bits_popcount.cpp": {
+  "algorithm": "Count Set Bits",
+  "category": "Basic Operations",
+  "function": "Efficiently count 1s (Popcount / Brian Kernighan).",
+  "type": "Bitwise Trick"
+ },
+ "Bit Manipulation/Exercises/04_lowest_set_bit_isolate_remove.cpp": {
+  "algorithm": "Lowest Set Bit",
+  "category": "Basic Operations",
+  "function": "Isolate the rightmost set bit using n&−n.",
+  "type": "Bitwise Trick"
+ },
+ "Bit Manipulation/Exercises/05_subset_representation_bitmask.cpp": {
+  "algorithm": "Subset Representation",
+  "category": "Bitmasking",
+  "function": "Using bits to represent presence/absence in a set.",
+  "type": "Bitmasking"
+ },
+ "Bit Manipulation/Exercises/06_iterating_submasks.cpp": {
+  "algorithm": "Iterating Submasks",
+  "category": "Bitmasking",
+  "function": "Traversing all submasks of a mask in O(3n) total.",
+  "type": "CP Technique"
+ },
+ "Bit Manipulation/Exercises/07_bitmask_dp.cpp": {
+  "algorithm": "Bitmask DP",
+  "category": "Bitmasking",
+  "function": "Solving exponential problems like TSP using state masks.",
+  "type": "DP / Bitmask"
+ },
+ "Bit Manipulation/Exercises/08_gospers_hack_k_bit_subsets.cpp": {
+  "algorithm": "Gosper's Hack",
+  "category": "Bitmasking",
+  "function": "Iterate through all subsets of size k in O(k·n).",
+  "type": "Combinatorial"
+ },
+ "Bit Manipulation/Exercises/09_xor_unique_element.cpp": {
+  "algorithm": "XOR Unique Element",
+  "category": "XOR Properties",
+  "function": "Find the non-repeating element in linear time.",
+  "type": "XOR Trick"
+ },
+ "Bit Manipulation/Exercises/10_xor_prefix_sum_range_query.cpp": {
+  "algorithm": "XOR Prefix Sum",
+  "category": "XOR Properties",
+  "function": "Range XOR queries using the property X⊕X=0.",
+  "type": "Prefix Sum"
+ },
+ "Bit Manipulation/Exercises/11_linear_basis_xor_basis.cpp": {
+  "algorithm": "Linear Basis",
+  "category": "XOR Properties",
+  "function": "A basis that spans the XOR space of a set of numbers.",
+  "type": "Advanced Algebra"
+ },
+ "Bit Manipulation/Exercises/12_sos_dp_sum_over_subsets.cpp": {
+  "algorithm": "SOS DP",
+  "category": "Advanced CP",
+  "function": "Sum Over Subsets; computing f(mask)=∑sub⊆mask g(sub).",
+  "type": "Advanced DP"
+ },
+ "Bit Manipulation/Exercises/13_fwht_xor_and_or_convolution.cpp": {
+  "algorithm": "FWHT",
+  "category": "Advanced CP",
+  "function": "Fast Walsh-Hadamard Transform for bitwise convolutions.",
+  "type": "Transformation"
+ },
+ "Bit Manipulation/Exercises/14_gray_code_encode_decode.cpp": {
+  "algorithm": "Gray Code",
+  "category": "Advanced CP",
+  "function": "Generate binary strings where adjacent codes differ by one bit.",
+  "type": "Combinatorics"
+ },
+ "Bit Manipulation/Exercises/15_builtin_bit_functions.cpp": {
+  "algorithm": "Built-in Functions",
+  "category": "Advanced CP",
+  "function": "Using hardware-optimized clz (leading zeros) or popcount.",
+  "type": "Optimization"
+ },
+ "Bit Manipulation/Exercises/16_binary_exponentiation_fast_power.cpp": {
+  "algorithm": "Binary Exponentiation",
+  "category": "Miscellaneous",
+  "function": "Calculating a^b(modm) based on the bits of b.",
+  "type": "Math / Bitwise"
+ },
+ "Bit Manipulation/Exercises/17_branchless_operations_swap_abs_min_max.cpp": {
+  "algorithm": "Swap / Abs",
+  "category": "Miscellaneous",
+  "function": "Branchless absolute value and XOR-based swapping.",
+  "type": "Optimization"
+ },
+ "Binary Search/Exercises/01_standard_binary_search.cpp": {
+  "algorithm": "Standard Binary Search",
+  "category": "Classical Search",
+  "function": "Find a specific value in a sorted array in O(logn).",
+  "type": "Divide & Conquer"
+ },
+ "Binary Search/Exercises/02_lower_upper_bound.cpp": {
+  "algorithm": "Lower / Upper Bound",
+  "category": "Classical Search",
+  "function": "Find the first element ≥ or > than a given value.",
+  "type": "Divide & Conquer"
+ },
+ "Binary Search/Exercises/03_real_number_binary_search.cpp": {
+  "algorithm": "Real Number BS",
+  "category": "Classical Search",
+  "function": "Search with high precision (e.g., 10⁻⁹) using fixed iterations.",
+  "type": "Divide & Conquer"
+ },
+ "Binary Search/Exercises/04_binary_search_on_answer.cpp": {
+  "algorithm": "Binary Search on Answer",
+  "category": "Optimization",
+  "function": "Solving 'maximize the minimum' or 'minimize the maximum' problems.",
+  "type": "CP Technique"
+ },
+ "Binary Search/Exercises/05_ternary_search.cpp": {
+  "algorithm": "Ternary Search",
+  "category": "Optimization",
+  "function": "Find the peak or valley of a unimodal function.",
+  "type": "Divide & Conquer"
+ },
+ "Binary Search/Exercises/06_golden_section_search.cpp": {
+  "algorithm": "Golden Section Search",
+  "category": "Optimization",
+  "function": "A more efficient version of Ternary Search using the golden ratio.",
+  "type": "Optimization"
+ },
+ "Binary Search/Exercises/07_parallel_binary_search.cpp": {
+  "algorithm": "Parallel Binary Search",
+  "category": "Advanced CP",
+  "function": "Processing many binary search queries at once to optimize complexity.",
+  "type": "Advanced CP"
+ },
+ "Binary Search/Exercises/08_wqs_binary_search_aliens.cpp": {
+  "algorithm": "WQS / Aliens Trick",
+  "category": "Advanced CP",
+  "function": "Reducing DP dimensions by binary searching on a penalty (cost).",
+  "type": "DP / Binary Search"
+ },
+ "Binary Search/Exercises/09_fractional_cascading.cpp": {
+  "algorithm": "Fractional Cascading",
+  "category": "Advanced CP",
+  "function": "Speeding up sequential binary searches in multiple lists.",
+  "type": "Data Structure"
+ },
+ "Binary Search/Exercises/10_exponential_search.cpp": {
+  "algorithm": "Exponential Search",
+  "category": "Advanced CP",
+  "function": "Searching in infinite or unknown-sized lists by doubling ranges.",
+  "type": "Searching"
+ },
+ "Binary Search/Exercises/11_binary_lifting.cpp": {
+  "algorithm": "Binary Lifting",
+  "category": "Tree/Graph",
+  "function": "Efficiently jumping up a tree using power-of-2 distances.",
+  "type": "Optimization"
+ },
+ "Binary Search/Exercises/12_lca_binary_lifting.cpp": {
+  "algorithm": "LCA (Binary Lifting)",
+  "category": "Tree/Graph",
+  "function": "Finding the Lowest Common Ancestor using logarithmic jumps.",
+  "type": "Tree Algorithm"
+ },
+ "Binary Search/Exercises/13_binary_search_convex_hull.cpp": {
+  "algorithm": "BS on Convex Hull",
+  "category": "Geometry",
+  "function": "Finding tangents or intersection points in O(logn).",
+  "type": "Geometry"
+ },
+ "Binary Search/Exercises/14_2d_matrix_search.cpp": {
+  "algorithm": "2D Matrix Search",
+  "category": "Miscellaneous",
+  "function": "Efficiently searching in sorted grids or matrices.",
+  "type": "Searching"
+ },
+ "Binary Search/Exercises/15_interpolation_search.cpp": {
+  "algorithm": "Interpolation Search",
+  "category": "Miscellaneous",
+  "function": "Estimating position for uniformly distributed sorted data.",
+  "type": "Searching"
+ },
+ "Recursion and Backtracking/Exercises/01_Factorial_Fibonacci.cpp": {
+  "algorithm": "Factorial / Fibonacci",
+  "category": "Recursion Basics",
+  "function": "Understanding base cases and recursive steps.",
+  "type": "Fundamental"
+ },
+ "Recursion and Backtracking/Exercises/02_TailRecursion.cpp": {
+  "algorithm": "Tail Recursion",
+  "category": "Recursion Basics",
+  "function": "A recursive call where no work is left after the call returns.",
+  "type": "Optimization"
+ },
+ "Recursion and Backtracking/Exercises/03_MasterTheorem.cpp": {
+  "algorithm": "Master Theorem",
+  "category": "Recursion Basics",
+  "function": "Solving time complexity for Divide & Conquer recurrences.",
+  "type": "Theory"
+ },
+ "Recursion and Backtracking/Exercises/04_RecursionTree.cpp": {
+  "algorithm": "Recursion Tree",
+  "category": "Recursion Basics",
+  "function": "Visualizing the branching factor and depth of calls.",
+  "type": "Analysis"
+ },
+ "Recursion and Backtracking/Exercises/05_NQueens.cpp": {
+  "algorithm": "N-Queens Problem",
+  "category": "Classic Backtracking",
+  "function": "Placing queens on a board using state restoration.",
+  "type": "Constraint"
+ },
+ "Recursion and Backtracking/Exercises/06_SudokuSolver.cpp": {
+  "algorithm": "Sudoku Solver",
+  "category": "Classic Backtracking",
+  "function": "Standard backtracking with row/column/box constraints.",
+  "type": "Constraint"
+ },
+ "Recursion and Backtracking/Exercises/07_RatInAMaze.cpp": {
+  "algorithm": "Rat in a Maze",
+  "category": "Classic Backtracking",
+  "function": "Exploring valid paths and backtracking on dead ends.",
+  "type": "Pathfinding"
+ },
+ "Recursion and Backtracking/Exercises/08_Subsets_Permutations.cpp": {
+  "algorithm": "Subsets / Permutations",
+  "category": "Classic Backtracking",
+  "function": "Generating combinatorial structures recursively.",
+  "type": "Combinatorial"
+ },
+ "Recursion and Backtracking/Exercises/09_Pruning.cpp": {
+  "algorithm": "Pruning",
+  "category": "Advanced CP",
+  "function": "Cutting off search branches that are guaranteed to fail.",
+  "type": "Optimization"
+ },
+ "Recursion and Backtracking/Exercises/10_MeetInTheMiddle.cpp": {
+  "algorithm": "Meet-in-the-middle",
+  "category": "Advanced CP",
+  "function": "Splitting a search space (e.g., 2⁴⁰) into two manageable halves (2²⁰).",
+  "type": "Search Strategy"
+ },
+ "Recursion and Backtracking/Exercises/11_BitmaskBacktracking.cpp": {
+  "algorithm": "Bitmask Backtracking",
+  "category": "Advanced CP",
+  "function": "Using bitwise operations to track state (e.g., used numbers).",
+  "type": "Optimization"
+ },
+ "Recursion and Backtracking/Exercises/12_DancingLinks_DLX.cpp": {
+  "algorithm": "Dancing Links (DLX)",
+  "category": "Advanced CP",
+  "function": "Knuth's specialized technique for exact cover problems.",
+  "type": "Advanced CP"
+ },
+ "Recursion and Backtracking/Exercises/13_IDDFS.cpp": {
+  "algorithm": "IDDFS",
+  "category": "Advanced CP",
+  "function": "Using DFS to simulate BFS-like depth limits.",
+  "type": "Search Technique"
+ },
+ "Recursion and Backtracking/Exercises/14_AlphaBetaPruning.cpp": {
+  "algorithm": "Alpha-Beta Pruning",
+  "category": "Advanced CP",
+  "function": "Reducing the number of nodes evaluated in a Minimax tree.",
+  "type": "Game Theory"
+ },
+ "Recursion and Backtracking/Exercises/15_Memoization.cpp": {
+  "algorithm": "Memoization",
+  "category": "Advanced CP",
+  "function": "Storing results of recursive calls to avoid redundant work.",
+  "type": "DP Foundation"
+ },
+ "FSTrees/Exercises/01_StandardBIT.cpp": {
+  "algorithm": "Standard BIT",
+  "category": "Fenwick Tree (BIT)",
+  "function": "Point updates and prefix sum queries in O(logn).",
+  "type": "Data Structure"
+ },
+ "FSTrees/Exercises/02_RangeUpdate_PointQuery_BIT.cpp": {
+  "algorithm": "Range Update, Point Query",
+  "category": "Fenwick Tree (BIT)",
+  "function": "Using a difference array logic within a BIT.",
+  "type": "Data Structure"
+ },
+ "FSTrees/Exercises/03_RangeUpdate_RangeQuery_BIT.cpp": {
+  "algorithm": "Range Update & Query",
+  "category": "Fenwick Tree (BIT)",
+  "function": "Maintaining two BITs to support full range operations.",
+  "type": "Advanced BIT"
+ },
+ "FSTrees/Exercises/04_2D_FenwickTree.cpp": {
+  "algorithm": "2D Fenwick Tree",
+  "category": "Fenwick Tree (BIT)",
+  "function": "Handling point updates and subgrid sums in a matrix.",
+  "type": "Multi-dimensional"
+ },
+ "FSTrees/Exercises/05_BinaryLifting_BIT.cpp": {
+  "algorithm": "Binary Lifting on BIT",
+  "category": "Fenwick Tree (BIT)",
+  "function": "Finding the first index with a prefix sum ≥K in O(logn).",
+  "type": "Optimization"
+ },
+ "FSTrees/Exercises/06_StandardSegmentTree.cpp": {
+  "algorithm": "Standard Segment Tree",
+  "category": "Segment Tree",
+  "function": "Range queries (Sum/Min/Max) and point updates.",
+  "type": "Data Structure"
+ },
+ "FSTrees/Exercises/07_LazyPropagation_SegTree.cpp": {
+  "algorithm": "Lazy Propagation",
+  "category": "Segment Tree",
+  "function": "Handling range updates by 'lazily' passing values down.",
+  "type": "Optimization"
+ },
+ "FSTrees/Exercises/08_DynamicSegmentTree.cpp": {
+  "algorithm": "Dynamic Segment Tree",
+  "category": "Segment Tree",
+  "function": "Allocating nodes only when needed for ranges up to 10⁹.",
+  "type": "Advanced CP"
+ },
+ "FSTrees/Exercises/09_PersistentSegmentTree.cpp": {
+  "algorithm": "Persistent Segment Tree",
+  "category": "Segment Tree",
+  "function": "Querying the tree at any point in its history (versions).",
+  "type": "Advanced CP"
+ },
+ "FSTrees/Exercises/10_IterativeSegmentTree.cpp": {
+  "algorithm": "Iterative Segment Tree",
+  "category": "Segment Tree",
+  "function": "A space-efficient, non-recursive implementation.",
+  "type": "Optimization"
+ },
+ "FSTrees/Exercises/11_SegmentTreeBeats.cpp": {
+  "algorithm": "Segment Tree Beats",
+  "category": "Segment Tree",
+  "function": "Handling range Aᵢ=min(Aᵢ,X) and range sum queries.",
+  "type": "Advanced CP"
+ },
+ "FSTrees/Exercises/12_LiChaoTree.cpp": {
+  "algorithm": "Li-Chao Tree",
+  "category": "Segment Tree",
+  "function": "Specialized Segment Tree for finding min/max of lines at X.",
+  "type": "Geometry / CP"
+ },
+ "FSTrees/Exercises/13_SegmentTreeMerging.cpp": {
+  "algorithm": "Segment Tree Merging",
+  "category": "Segment Tree",
+  "function": "Efficiently merging two trees (often used in Tree DP).",
+  "type": "Tree Algorithm"
+ },
+ "FSTrees/Exercises/14_WalkOnSegmentTree.cpp": {
+  "algorithm": "Walk on Segment Tree",
+  "category": "Segment Tree",
+  "function": "Finding the first element meeting a condition in O(logn).",
+  "type": "Search Technique"
+ },
+ "FSTrees/Exercises/15_BIT_over_SegmentTree.cpp": {
+  "algorithm": "BIT over Segment Tree",
+  "category": "Advanced Hybrid",
+  "function": "Solving 2D range update/query problems.",
+  "type": "Advanced CP"
+ },
+ "FSTrees/Exercises/16_CDQ_Division.cpp": {
+  "algorithm": "CDQ Division",
+  "category": "Advanced Hybrid",
+  "function": "Divide and Conquer approach to solve 3D/4D range problems.",
+  "type": "Offline Technique"
+ },
+ "Tries/Exercises/01_StandardTrie_Insert_Search_Delete.cpp": {
+  "algorithm": "Standard Trie",
+  "category": "Basics",
+  "function": "Storing strings where each edge represents a character.",
+  "type": "Data Structure"
+ },
+ "Tries/Exercises/02_PrefixSearch.cpp": {
+  "algorithm": "Prefix Search",
+  "category": "Basics",
+  "function": "Finding if any word in the dictionary starts with a specific prefix.",
+  "type": "Fundamental"
+ },
+ "Tries/Exercises/03_TrieUsingArrays.cpp": {
+  "algorithm": "Trie using Arrays",
+  "category": "Memory Optimization",
+  "function": "Using node[26] for fast, constant-time character transitions.",
+  "type": "Implementation"
+ },
+ "Tries/Exercises/04_TrieUsingHashMaps.cpp": {
+  "algorithm": "Trie using Hash Maps",
+  "category": "Memory Optimization",
+  "function": "Saving space for large character sets (Unicode) at the cost of speed.",
+  "type": "Implementation"
+ },
+ "Tries/Exercises/05_CompressedTrie.cpp": {
+  "algorithm": "Compressed Trie",
+  "category": "Memory Optimization",
+  "function": "Merging nodes with a single child to reduce memory footprint.",
+  "type": "Optimization"
+ },
+ "Tries/Exercises/06_BinaryTrie_01Trie.cpp": {
+  "algorithm": "Binary (0/1) Trie",
+  "category": "XOR Tries",
+  "function": "Storing bits of integers to solve bitwise problems.",
+  "type": "Bitwise / CP"
+ },
+ "Tries/Exercises/07_MaxXORPair.cpp": {
+  "algorithm": "Max XOR Pair",
+  "category": "XOR Tries",
+  "function": "Finding two numbers in a set that produce the maximum XOR.",
+  "type": "CP Technique"
+ },
+ "Tries/Exercises/08_MaxXORSubarray.cpp": {
+  "algorithm": "Max XOR Subarray",
+  "category": "XOR Tries",
+  "function": "Combining Prefix XOR with a Binary Trie for O(N·logmaxAᵢ).",
+  "type": "CP Technique"
+ },
+ "Tries/Exercises/09_PersistentTrie.cpp": {
+  "algorithm": "Persistent Trie",
+  "category": "Advanced CP",
+  "function": "Versioning the Trie to query 'the state after i insertions.'",
+  "type": "Advanced CP"
+ },
+ "Tries/Exercises/10_AhoCorasick.cpp": {
+  "algorithm": "Aho-Corasick",
+  "category": "Advanced CP",
+  "function": "Adding failure links to a Trie for multi-pattern matching.",
+  "type": "Automaton"
+ },
+ "Tries/Exercises/11_TrieWithDP.cpp": {
+  "algorithm": "Trie with DP",
+  "category": "Advanced CP",
+  "function": "Solving string counting/matching problems using DP on Trie nodes.",
+  "type": "DP"
+ },
+ "Tries/Exercises/12_XORLessThanK.cpp": {
+  "algorithm": "XOR Less than K",
+  "category": "Advanced CP",
+  "function": "Counting pairs (aᵢ,aⱼ) such that (aᵢ⊕aⱼ)<K.",
+  "type": "Bitwise / CP"
+ },
+ "Tries/Exercises/13_TrieEulerTour.cpp": {
+  "algorithm": "Trie + Euler Tour",
+  "category": "Advanced CP",
+  "function": "Mapping the Trie to an array to perform range updates/queries.",
+  "type": "Advanced CP"
+ },
+ "LL/Exercises/01_singly_linked_list.cpp": {
+  "algorithm": "Singly Linked List",
+  "category": "Basics",
+  "function": "Standard linear sequence with one-way pointers.",
+  "type": "Data Structure"
+ },
+ "LL/Exercises/02_doubly_linked_list.cpp": {
+  "algorithm": "Doubly Linked List",
+  "category": "Basics",
+  "function": "Two-way navigation (next and previous).",
+  "type": "Data Structure"
+ },
+ "LL/Exercises/03_circular_linked_list.cpp": {
+  "algorithm": "Circular Linked List",
+  "category": "Basics",
+  "function": "The tail node connects back to the head.",
+  "type": "Data Structure"
+ },
+ "LL/Exercises/04_reverse_linked_list.cpp": {
+  "algorithm": "Reverse List",
+  "category": "Classic Problems",
+  "function": "Reversing pointer directions iteratively or recursively.",
+  "type": "Fundamental"
+ },
+ "LL/Exercises/05_floyds_cycle_detection.cpp": {
+  "algorithm": "Floyd's Cycle Finding",
+  "category": "Classic Problems",
+  "function": "Detecting loops using 'Slow' and 'Fast' pointers.",
+  "type": "Two Pointers"
+ },
+ "LL/Exercises/06_find_middle_node.cpp": {
+  "algorithm": "Find Middle Node",
+  "category": "Classic Problems",
+  "function": "Locating the center node in a single traversal.",
+  "type": "Two Pointers"
+ },
+ "LL/Exercises/07_merge_sorted_lists.cpp": {
+  "algorithm": "Merge Sorted Lists",
+  "category": "Classic Problems",
+  "function": "Standard merging technique used in Merge Sort for lists.",
+  "type": "Merging"
+ },
+ "LL/Exercises/08_skip_list.cpp": {
+  "algorithm": "Skip List",
+  "category": "Advanced CP",
+  "function": "Multiple layers of pointers for O(logn) search/insert.",
+  "type": "Randomized"
+ },
+ "LL/Exercises/09_xor_linked_list.cpp": {
+  "algorithm": "XOR Linked List",
+  "category": "Advanced CP",
+  "function": "Storing next ^ prev in one field to save memory.",
+  "type": "Bit Manipulation"
+ },
+ "LL/Exercises/10_static_linked_list.cpp": {
+  "algorithm": "Static Linked List",
+  "category": "Advanced CP",
+  "function": "Using arrays as 'nodes' to avoid dynamic memory overhead.",
+  "type": "Optimization"
+ },
+ "LL/Exercises/13_link_cut_tree.cpp": {
+  "algorithm": "Link-Cut Tree",
+  "category": "Complex Structures",
+  "function": "A dynamic tree structure built using Splay Trees.",
+  "type": "Dynamic Tree"
+ },
+ "LL/Exercises/14_dancing_links_dlx.cpp": {
+  "algorithm": "Dancing Links (DLX)",
+  "category": "Complex Structures",
+  "function": "Knuth's technique for solving Exact Cover (e.g., Sudoku).",
+  "type": "Backtracking"
+ },
+ "LL/Exercises/11_lru_cache.cpp": {
+  "algorithm": "LRU Cache",
+  "category": "Applications",
+  "function": "Efficiently eviction using a Hash Map + Doubly LL.",
+  "type": "Design Pattern"
+ },
+ "LL/Exercises/12_block_decomposition_list.cpp": {
+  "algorithm": "Block Decomposition",
+  "category": "Applications",
+  "function": "Applying square root decomposition to list elements.",
+  "type": "CP Technique"
+ },
+ "Heap/Exercises/01_binary_heap_max_min.cpp": {
+  "algorithm": "Binary Heap (Max/Min)",
+  "category": "Basics",
+  "function": "Complete binary tree satisfying the heap property.",
+  "type": "Data Structure"
+ },
+ "Heap/Exercises/02_heapify_build_heap_linear.cpp": {
+  "algorithm": "Heapify",
+  "category": "Basics",
+  "function": "Building a heap from an array in linear O(n) time.",
+  "type": "Algorithm"
+ },
+ "Heap/Exercises/03_priority_queue_stl_interface.cpp": {
+  "algorithm": "Priority Queue",
+  "category": "Basics",
+  "function": "Standard interface for O(logn) insertion and extraction.",
+  "type": "Interface"
+ },
+ "Heap/Exercises/04_heapsort_inplace.cpp": {
+  "algorithm": "Heapsort",
+  "category": "Classic Algorithms",
+  "function": "Sorting an array in-place using the heap property.",
+  "type": "Sorting"
+ },
+ "Heap/Exercises/05_k_way_merge_sorted_streams.cpp": {
+  "algorithm": "K-way Merge",
+  "category": "Classic Algorithms",
+  "function": "Efficiently merging K sorted streams using a heap.",
+  "type": "Multi-way Merge"
+ },
+ "Heap/Exercises/06_top_k_elements.cpp": {
+  "algorithm": "Top K Elements",
+  "category": "Classic Algorithms",
+  "function": "Using a heap of size K to track largest/smallest items.",
+  "type": "Optimization"
+ },
+ "Heap/Exercises/07_lazy_deletion_priority_queue.cpp": {
+  "algorithm": "Lazy Deletion",
+  "category": "Advanced CP",
+  "function": "Using two heaps to 'delete' elements from a Priority Queue.",
+  "type": "CP Technique"
+ },
+ "Heap/Exercises/08_median_in_stream_two_heaps.cpp": {
+  "algorithm": "Median in a Stream",
+  "category": "Advanced CP",
+  "function": "Maintaining two heaps (Min & Max) to find the median.",
+  "type": "Two-Heap Logic"
+ },
+ "Heap/Exercises/09_binomial_heap.cpp": {
+  "algorithm": "Binomial Heap",
+  "category": "Advanced CP",
+  "function": "A collection of binomial trees that allows O(logn) merging.",
+  "type": "Mergeable Heap"
+ },
+ "Heap/Exercises/10_fibonacci_heap.cpp": {
+  "algorithm": "Fibonacci Heap",
+  "category": "Advanced CP",
+  "function": "Optimized structure for Dijkstra's with O(1) decrease-key.",
+  "type": "Mergeable Heap"
+ },
+ "Heap/Exercises/11_leftist_skew_heap.cpp": {
+  "algorithm": "Leftist / Skew Heap",
+  "category": "Advanced CP",
+  "function": "Tree-based heaps designed specifically for fast merging.",
+  "type": "Mergeable Heap"
+ },
+ "Heap/Exercises/12_dijkstra_prim_heap.cpp": {
+  "algorithm": "Dijkstra's / Prim's",
+  "category": "Graph / Greedy",
+  "function": "Using a heap to pick the next closest node/edge efficiently.",
+  "type": "Graph Algorithm"
+ },
+ "Heap/Exercises/13_huffman_coding.cpp": {
+  "algorithm": "Huffman Coding",
+  "category": "Graph / Greedy",
+  "function": "Building an optimal prefix-free tree greedily via a heap.",
+  "type": "Greedy"
+ },
+ "Array/Exercises/13_two_pointers_remove_duplicates.cpp": {
+  "algorithm": "Remove Duplicates (Two Pointers)",
+  "category": "Two Pointers",
+  "function": "Use two indices to process a sorted array efficiently.",
+  "type": "Two Pointers"
+ }
+}

@@ -1,0 +1,290 @@
+[
+ {
+  "slug": "bs",
+  "title": "Binary Search — Complete Theory",
+  "file": "BS/BS",
+  "group": "Algorithmic Techniques & Math",
+  "combined": "Algorithms Technique & Maths",
+  "topic": "Binary Search",
+  "kind": "theory"
+ },
+ {
+  "slug": "bs-algorithms",
+  "title": "Binary Search — Algorithms and Programs",
+  "file": "BS/BS-Algorithms",
+  "group": "Algorithmic Techniques & Math",
+  "combined": "Algorithms Technique & Maths",
+  "topic": "Binary Search",
+  "kind": "algorithms"
+ },
+ {
+  "slug": "bit-manipulation",
+  "title": "Bit Manipulation — Complete Theory",
+  "file": "Bit-Manipulation/Bit-Manipulation",
+  "group": "Algorithmic Techniques & Math",
+  "combined": "Algorithms Technique & Maths",
+  "topic": "Bit Manipulation",
+  "kind": "theory"
+ },
+ {
+  "slug": "bit-manipulation-algorithms",
+  "title": "Bit Manipulation — Algorithms and Programs",
+  "file": "Bit-Manipulation/Algorithms",
+  "group": "Algorithmic Techniques & Math",
+  "combined": "Algorithms Technique & Maths",
+  "topic": "Bit Manipulation",
+  "kind": "algorithms"
+ },
+ {
+  "slug": "recursion-backtracking",
+  "title": "Recursion & Backtracking — Complete Theory",
+  "file": "Recursion and Backtracking/Recursion & Backtracking",
+  "group": "Algorithmic Techniques & Math",
+  "combined": "Algorithms Technique & Maths",
+  "topic": "Recursion and Backtracking",
+  "kind": "theory"
+ },
+ {
+  "slug": "recursion-algorithms",
+  "title": "Recursion & Backtracking — Algorithms and Programs",
+  "file": "Recursion and Backtracking/Recursion-Algorithms",
+  "group": "Algorithmic Techniques & Math",
+  "combined": "Algorithms Technique & Maths",
+  "topic": "Recursion and Backtracking",
+  "kind": "algorithms"
+ },
+ {
+  "slug": "greedy",
+  "title": "Greedy Algorithms — Complete Theory",
+  "file": "Greedy/Greedy",
+  "group": "Algorithmic Techniques & Math",
+  "combined": "Algorithms Technique & Maths",
+  "topic": "Greedy",
+  "kind": "theory"
+ },
+ {
+  "slug": "greedy-algorithms",
+  "title": "Greedy Algorithms — Algorithms and Programs",
+  "file": "Greedy/Greedy-Algorithms",
+  "group": "Algorithmic Techniques & Math",
+  "combined": "Algorithms Technique & Maths",
+  "topic": "Greedy",
+  "kind": "algorithms"
+ },
+ {
+  "slug": "dp",
+  "title": "Dynamic Programming — Complete Theory",
+  "file": "DP/DP",
+  "group": "Algorithmic Techniques & Math",
+  "combined": "Algorithms Technique & Maths",
+  "topic": "DP",
+  "kind": "theory"
+ },
+ {
+  "slug": "dp-algorithms",
+  "title": "Dynamic Programming — Algorithms and Programs",
+  "file": "DP/DP-Algorithms",
+  "group": "Algorithmic Techniques & Math",
+  "combined": "Algorithms Technique & Maths",
+  "topic": "DP",
+  "kind": "algorithms"
+ },
+ {
+  "slug": "maths",
+  "title": "Maths for DSA — Complete Theory",
+  "file": "Maths/Maths",
+  "group": "Algorithmic Techniques & Math",
+  "combined": "Algorithms Technique & Maths",
+  "topic": "Maths",
+  "kind": "theory"
+ },
+ {
+  "slug": "maths-algorithms",
+  "title": "Mathematics — Algorithms and Programs",
+  "file": "Maths/Maths-Algorithms",
+  "group": "Algorithmic Techniques & Math",
+  "combined": "Algorithms Technique & Maths",
+  "topic": "Maths",
+  "kind": "algorithms"
+ },
+ {
+  "slug": "sorting-algorithms",
+  "title": "Sorting Algorithms — Theory and Programs",
+  "file": "Sorting/Sorting Algorithms",
+  "group": "Algorithmic Techniques & Math",
+  "combined": "Algorithms Technique & Maths",
+  "topic": "Sorting",
+  "kind": "algorithms"
+ },
+ {
+  "slug": "array",
+  "title": "Arrays — Complete Theory",
+  "file": "Array/Array",
+  "group": "Linear Data Structures",
+  "combined": "Linear Data Structure",
+  "topic": "Array",
+  "kind": "theory"
+ },
+ {
+  "slug": "array-algorithms",
+  "title": "Array Algorithms — Algorithms and Programs",
+  "file": "Array/Array-Algorithms",
+  "group": "Linear Data Structures",
+  "combined": "Linear Data Structure",
+  "topic": "Array",
+  "kind": "algorithms"
+ },
+ {
+  "slug": "string",
+  "title": "Strings — Complete Theory",
+  "file": "String/String",
+  "group": "Linear Data Structures",
+  "combined": "Linear Data Structure",
+  "topic": "String",
+  "kind": "theory"
+ },
+ {
+  "slug": "string-algorithms",
+  "title": "String Algorithms — Algorithms and Programs",
+  "file": "String/String-Algorithms",
+  "group": "Linear Data Structures",
+  "combined": "Linear Data Structure",
+  "topic": "String",
+  "kind": "algorithms"
+ },
+ {
+  "slug": "ll",
+  "title": "Linked Lists — Complete Theory",
+  "file": "LL/LL",
+  "group": "Linear Data Structures",
+  "combined": "Linear Data Structure",
+  "topic": "LL",
+  "kind": "theory"
+ },
+ {
+  "slug": "ll-algorithms",
+  "title": "Linked List — Algorithms and Programs",
+  "file": "LL/LL-Algorithms",
+  "group": "Linear Data Structures",
+  "combined": "Linear Data Structure",
+  "topic": "LL",
+  "kind": "algorithms"
+ },
+ {
+  "slug": "stack",
+  "title": "Stacks — Complete Theory",
+  "file": "Stack and Queues/Stack",
+  "group": "Linear Data Structures",
+  "combined": "Linear Data Structure",
+  "topic": "Stack and Queue",
+  "kind": "theory"
+ },
+ {
+  "slug": "queue",
+  "title": "Queues — Complete Theory",
+  "file": "Stack and Queues/Queue",
+  "group": "Linear Data Structures",
+  "combined": "Linear Data Structure",
+  "topic": "Stack and Queue",
+  "kind": "theory"
+ },
+ {
+  "slug": "sq-algorithms",
+  "title": "Stacks & Queues — Algorithms and Programs",
+  "file": "Stack and Queues/SQ-Algorithms",
+  "group": "Linear Data Structures",
+  "combined": "Linear Data Structure",
+  "topic": "Stack and Queue",
+  "kind": "algorithms"
+ },
+ {
+  "slug": "tree",
+  "title": "Trees — Complete Theory (13 Patterns)",
+  "file": "Tree/Tree",
+  "group": "Non-Linear Data Structures",
+  "combined": "Non-Linear Data Structure",
+  "topic": "Tree",
+  "kind": "theory"
+ },
+ {
+  "slug": "tree-algorithms",
+  "title": "Trees — Algorithms and Programs",
+  "file": "Tree/Tree-Algorithms",
+  "group": "Non-Linear Data Structures",
+  "combined": "Non-Linear Data Structure",
+  "topic": "Tree",
+  "kind": "algorithms"
+ },
+ {
+  "slug": "heaps",
+  "title": "Heaps — Complete Theory",
+  "file": "Heaps/Heaps",
+  "group": "Non-Linear Data Structures",
+  "combined": "Non-Linear Data Structure",
+  "topic": "Heap",
+  "kind": "theory"
+ },
+ {
+  "slug": "heaps-algorithms",
+  "title": "Heaps — Algorithms and Programs",
+  "file": "Heaps/Heaps-Algorithms",
+  "group": "Non-Linear Data Structures",
+  "combined": "Non-Linear Data Structure",
+  "topic": "Heap",
+  "kind": "algorithms"
+ },
+ {
+  "slug": "tries",
+  "title": "Tries — Complete Theory",
+  "file": "Tries/Tries",
+  "group": "Non-Linear Data Structures",
+  "combined": "Non-Linear Data Structure",
+  "topic": "Tries",
+  "kind": "theory"
+ },
+ {
+  "slug": "tries-algorithms",
+  "title": "Tries — Algorithms and Programs",
+  "file": "Tries/Tries-Algorithms",
+  "group": "Non-Linear Data Structures",
+  "combined": "Non-Linear Data Structure",
+  "topic": "Tries",
+  "kind": "algorithms"
+ },
+ {
+  "slug": "f-stree",
+  "title": "Fenwick Tree & Segment Tree — Complete Theory",
+  "file": "Fenwick and Segment Tree/F&STree",
+  "group": "Non-Linear Data Structures",
+  "combined": "Non-Linear Data Structure",
+  "topic": "FSTrees",
+  "kind": "theory"
+ },
+ {
+  "slug": "f-stree-algorithms",
+  "title": "Fenwick & Segment Trees — Algorithms and Programs",
+  "file": "Fenwick and Segment Tree/F&STree-Algorithms",
+  "group": "Non-Linear Data Structures",
+  "combined": "Non-Linear Data Structure",
+  "topic": "FSTrees",
+  "kind": "algorithms"
+ },
+ {
+  "slug": "graph",
+  "title": "Graphs — Complete Theory (12 Patterns)",
+  "file": "Graph/Graph",
+  "group": "Non-Linear Data Structures",
+  "combined": "Non-Linear Data Structure",
+  "topic": "Graph",
+  "kind": "theory"
+ },
+ {
+  "slug": "graph-algorithms",
+  "title": "Graph Algorithms — Algorithms and Programs",
+  "file": "Graph/Graph-Algorithms",
+  "group": "Non-Linear Data Structures",
+  "combined": "Non-Linear Data Structure",
+  "topic": "Graph",
+  "kind": "algorithms"
+ }
+]

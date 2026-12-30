@@ -1,0 +1,2 @@
+import Link from "next/link";
+export default function NotFound() { return <div className="mx-auto max-w-md px-5 py-24 text-center"><h1 className="font-display text-2xl font-bold">This page does not exist</h1><p className="mt-2 text-muted-foreground">The file may have been renamed or removed in DSA Patterns. Press Ctrl K to search for it.</p><Link href="/" className="mt-5 inline-block underline underline-offset-4">Go to the topics</Link></div>; }

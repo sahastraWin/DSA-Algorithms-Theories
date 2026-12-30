@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" role="img" aria-label="DSA Pattern Visualizer: a binary search for 23 running step by step">
+<style>
+.t{font-family:"Space Grotesk","Segoe UI",system-ui,sans-serif} .m{font-family:"JetBrains Mono",Consolas,Menlo,monospace}
+.o1,.o2,.o3,.mid,.s1,.s2,.s3,.ring{animation:9s infinite both}
+.o1{animation-name:o1} .o2{animation-name:o2} .o3{animation-name:o3} .mid{animation-name:mid;animation-timing-function:cubic-bezier(.77,0,.175,1)}
+.s1{animation-name:s1} .s2{animation-name:s2} .s3{animation-name:s3} .ring{animation-name:s3}
+@keyframes o1{0%,24%{opacity:1}28%,96%{opacity:.22}100%{opacity:1}}
+@keyframes o2{0%,50%{opacity:1}54%,96%{opacity:.22}100%{opacity:1}}
+@keyframes o3{0%,50%{opacity:1}54%,96%{opacity:.22}100%{opacity:1}}
+@keyframes mid{0%,24%{transform:translateX(224px)}30%,50%{transform:translateX(336px)}56%,96%{transform:translateX(280px)}100%{transform:translateX(224px)}}
+@keyframes s1{0%,24%{opacity:1}27%,97%{opacity:0}100%{opacity:1}}
+@keyframes s2{0%,27%{opacity:0}30%,50%{opacity:1}53%,100%{opacity:0}}
+@keyframes s3{0%,55%{opacity:0}58%,96%{opacity:1}99%,100%{opacity:0}}
+@media (prefers-reduced-motion:reduce){.o1,.o2,.o3,.mid,.s1,.s2,.s3,.ring{animation-play-state:paused;animation-delay:-7s}}
+</style>
+<rect x="1" y="1" width="1198" height="298" rx="20" fill="#faf8f3" stroke="#ddd8cc"/>
+<text x="56" y="84" class="m" font-size="20" font-weight="700" fill="#1d1b26"><tspan fill="#6a3fd0">&lt;</tspan>DSA<tspan fill="#6a3fd0">/&gt;</tspan></text>
+<text class="t" font-size="42" font-weight="700" letter-spacing="-1" fill="#1d1b26"><tspan x="56" y="146">Watch a pattern run,</tspan><tspan x="56" y="194">then write it yourself</tspan></text>
+<text x="56" y="236" class="t" font-size="18" fill="#625e70">677 C++ programs, animated line by line</text>
+<g class="o1"><rect x="640" y="128" width="48" height="48" rx="9" fill="#ffffff" stroke="#ddd8cc"/><text x="664" y="158" text-anchor="middle" class="m" font-size="17" fill="#1d1b26">2</text></g><text x="664" y="116" text-anchor="middle" class="m" font-size="11" fill="#625e70">0</text><g class="o1"><rect x="696" y="128" width="48" height="48" rx="9" fill="#ffffff" stroke="#ddd8cc"/><text x="720" y="158" text-anchor="middle" class="m" font-size="17" fill="#1d1b26">5</text></g><text x="720" y="116" text-anchor="middle" class="m" font-size="11" fill="#625e70">1</text><g class="o1"><rect x="752" y="128" width="48" height="48" rx="9" fill="#ffffff" stroke="#ddd8cc"/><text x="776" y="158" text-anchor="middle" class="m" font-size="17" fill="#1d1b26">8</text></g><text x="776" y="116" text-anchor="middle" class="m" font-size="11" fill="#625e70">2</text><g class="o1"><rect x="808" y="128" width="48" height="48" rx="9" fill="#ffffff" stroke="#ddd8cc"/><text x="832" y="158" text-anchor="middle" class="m" font-size="17" fill="#1d1b26">12</text></g><text x="832" y="116" text-anchor="middle" class="m" font-size="11" fill="#625e70">3</text><g class="o1"><rect x="864" y="128" width="48" height="48" rx="9" fill="#ffffff" stroke="#ddd8cc"/><text x="888" y="158" text-anchor="middle" class="m" font-size="17" fill="#1d1b26">16</text></g><text x="888" y="116" text-anchor="middle" class="m" font-size="11" fill="#625e70">4</text><g class="hit"><rect x="920" y="128" width="48" height="48" rx="9" fill="#ffffff" stroke="#ddd8cc"/><text x="944" y="158" text-anchor="middle" class="m" font-size="17" fill="#1d1b26">23</text></g><text x="944" y="116" text-anchor="middle" class="m" font-size="11" fill="#625e70">5</text><g class="o3"><rect x="976" y="128" width="48" height="48" rx="9" fill="#ffffff" stroke="#ddd8cc"/><text x="1000" y="158" text-anchor="middle" class="m" font-size="17" fill="#1d1b26">38</text></g><text x="1000" y="116" text-anchor="middle" class="m" font-size="11" fill="#625e70">6</text><g class="o2"><rect x="1032" y="128" width="48" height="48" rx="9" fill="#ffffff" stroke="#ddd8cc"/><text x="1056" y="158" text-anchor="middle" class="m" font-size="17" fill="#1d1b26">56</text></g><text x="1056" y="116" text-anchor="middle" class="m" font-size="11" fill="#625e70">7</text><g class="o2"><rect x="1088" y="128" width="48" height="48" rx="9" fill="#ffffff" stroke="#ddd8cc"/><text x="1112" y="158" text-anchor="middle" class="m" font-size="17" fill="#1d1b26">72</text></g><text x="1112" y="116" text-anchor="middle" class="m" font-size="11" fill="#625e70">8</text>
+<rect class="ring" x="918" y="126" width="52" height="52" rx="11" fill="none" stroke="#17805a" stroke-width="3"/>
+<g class="mid"><path d="M664 184l7 10h-14z" fill="#1a6fb0"/><rect x="642" y="194" width="44" height="24" rx="6" fill="#1a6fb0"/><text x="664" y="211" text-anchor="middle" class="m" font-size="13" font-weight="700" fill="#faf8f3">mid</text></g>
+<text x="640" y="84" class="m" font-size="15" fill="#625e70">target = 23</text>
+<g class="m" font-size="15"><text class="s1" x="640" y="252" fill="#1d1b26">a[4] = 16 &lt; 23, go right</text><text class="s2" x="640" y="252" fill="#1d1b26">a[6] = 38 &gt; 23, go left</text><text class="s3" x="640" y="252" fill="#17805a">a[5] = 23, found in 3 steps</text></g>
+</svg>
